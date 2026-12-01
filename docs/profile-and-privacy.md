@@ -1,5 +1,9 @@
 # Profile, Roles & Privacy
 
+In `#your-profile`, use **View My Profile**, **Set My Roles**, **Quick Setup**, **Find a Member Profile**, or **Settings & Privacy**.
+
+![Your Profile panel](/images/panel-your-profile.svg)
+
 ## Profiles, Roles & Introductions {#roles}
 
 **What It Is**
@@ -12,16 +16,18 @@ Use it to update pronouns, identity, interests or connection preferences, or to 
 
 **How to Use It (Step-by-Step)**
 
-1. **Open** **My Profile and Roles** in Member Hub.
+1. **Open** **Set My Roles** in `#your-profile`.
 2. **Choose a** category, select your choices and save them. Review the roles Discord shows on your server profile.
-3. **Choose** **Write an Introduction**, open the Intro Builder and fill in the guided form and review the text before posting.
+3. **Choose** **Write an Introduction**, open the Intro Builder and fill in the guided form and review the text before posting in `#first-blossoms-introduction`.
 4. **To view** someone else's explicitly shared profile, run `/profile` and select the required `member`, or open **Find a Member Profile**.
 
 ::: info In Discord
-/profile member · My Profile and Roles · Write an Introduction
+/profile member · Set My Roles · Write an Introduction
 :::
 
 ## Settings, Privacy & After Hours {#privacy}
+
+![Settings and Privacy card](/images/panel-settings-privacy.svg)
 
 **What It Is**
 
@@ -33,7 +39,7 @@ Use it to change what others can see, what notifications you get or whether you 
 
 **How to Use It (Step-by-Step)**
 
-1. **Open** **Settings and Privacy** from Member Hub.
+1. **Open** **Settings & Privacy** in `#your-profile`.
 2. **Use** **Notification Roles** to edit role-based subscriptions. Use the **Level-Ups**, **Leaderboard**, **Public Profile**, and **Appreciation** buttons for their separate settings.
 3. **Read each** button as the action it will take. For example, **Hide on Leaderboard** removes your entries from the leaderboard views.
 4. **For the** 18+ After Hours area, open **#access-here** and read the access panel and choose **Enable 18+ Access** if eligible. Choose **Opt Out / Hide After Hours** to remove access.

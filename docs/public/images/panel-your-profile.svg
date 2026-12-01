@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="248" viewBox="0 0 760 248" role="img" aria-labelledby="title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="title">Your Profile</title>
+<rect x="0" y="0" width="760" height="248" rx="12" fill="#1e1f22"/>
+<rect x="12" y="12" width="736" height="224" rx="10" fill="#2b2d31"/>
+<rect x="12" y="20" width="4" height="208" rx="2" fill="#e11d48"/>
+<text x="36" y="40" fill="#c5c7cd" font-size="13" font-weight="600">#your-profile</text>
+<text x="36" y="74" fill="#f2f3f5" font-size="25" font-weight="700"># Your Profile</text>
+<text x="36" y="101" fill="#c5c7cd" font-size="15" font-weight="400">Manage how you show up in Rose City, finish setup, or find a member’s shared</text>
+<text x="36" y="122" fill="#c5c7cd" font-size="15" font-weight="400">profile.</text>
+<rect x="36" y="138" width="688" height="1" rx="0" fill="#4e5058"/>
+<rect x="36" y="151" width="151" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="174" fill="#ffffff" font-size="14" font-weight="650">View My Profile</text>
+<rect x="195" y="151" width="132" height="36" rx="5" fill="#5865f2"/>
+<text x="209" y="174" fill="#ffffff" font-size="14" font-weight="650">Set My Roles</text>
+<rect x="335" y="151" width="123" height="36" rx="5" fill="#5865f2"/>
+<text x="349" y="174" fill="#ffffff" font-size="14" font-weight="650">Quick Setup</text>
+<rect x="36" y="196" width="200" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="219" fill="#ffffff" font-size="14" font-weight="650">Find a Member Profile</text>
+<rect x="244" y="196" width="182" height="36" rx="5" fill="#5865f2"/>
+<text x="258" y="219" fill="#ffffff" font-size="14" font-weight="650">Settings &amp; Privacy</text>
+</svg>

@@ -17,7 +17,7 @@ features:
     details: Set roles, write an intro, and choose what to share.
     link: /profile-and-privacy
   - icon: 📝
-    title: 23 Guided Forums
+    title: 28 Forums & 23 Guided Launchers
     details: Pick a topic and open a guided posting form.
     link: /forums
   - icon: 📅
@@ -60,8 +60,8 @@ Open this guide when you join PDX Queer Social or need to find a specific tool.
 
 **How to Use It (Step-by-Step)**
 
-1. **Get settled.** Follow the [Welcome Home steps](/getting-started#welcome).
-2. **Find your tools.** Run `/hub` in Discord to open [Member Hub](/getting-started#member-hub).
+1. **Get settled.** Start in `#start-here`, read `#rose-city-rules`, complete CAPTCHA, and finish the seven-step checklist before the 30-minute cleanup. See [Entryway verification](/start/verification) for how Join Guard screens new joins.
+2. **Find your tools.** Run `/hub` in Discord to open the [8-channel Member Hub](/getting-started#member-hub).
 3. **Ask privately.** Open a case through [Guardian Mail](/support-and-safety#guardian-mail).
 
 </div>

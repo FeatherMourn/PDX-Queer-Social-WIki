@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="458" viewBox="0 0 544 458" role="img" aria-labelledby="title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="title">Plan a PDX Meetup</title>
+<rect x="0" y="0" width="544" height="458" rx="12" fill="#1e1f22"/>
+<rect x="12" y="12" width="520" height="434" rx="10" fill="#313338"/>
+<text x="36" y="51" fill="#f2f3f5" font-size="23" font-weight="700">Plan a PDX Meetup</text>
+<text x="494" y="48" fill="#c5c7cd" font-size="18" font-weight="600">×</text>
+<text x="36" y="90" fill="#f2f3f5" font-size="13" font-weight="700">ACTIVITY TITLE *</text>
+<rect x="36" y="99" width="472" height="42" rx="5" fill="#1e1f22"/>
+<text x="48" y="121" fill="#c5c7cd" font-size="14" font-weight="400">Sketching at Laurelhurst Park</text>
+<text x="36" y="170" fill="#f2f3f5" font-size="13" font-weight="700">LOCATION, ACCESS, AND WHEN *</text>
+<rect x="36" y="179" width="472" height="60" rx="5" fill="#1e1f22"/>
+<text x="48" y="201" fill="#c5c7cd" font-size="14" font-weight="400">SE 39th &amp; Stark, bus 15 | Saturday at 2 PM Pacific or</text>
+<text x="48" y="221" fill="#c5c7cd" font-size="14" font-weight="400">PENDING</text>
+<text x="36" y="268" fill="#f2f3f5" font-size="13" font-weight="700">COST WITH OPTIONAL SEAT CAP *</text>
+<rect x="36" y="277" width="472" height="42" rx="5" fill="#1e1f22"/>
+<text x="48" y="299" fill="#c5c7cd" font-size="14" font-weight="400">Free or Free | 12</text>
+<text x="36" y="343" fill="#c5c7cd" font-size="14" font-weight="400">Select up to 2 tags and attach up to 4 photos.</text>
+<rect x="12" y="382" width="520" height="64" rx="10" fill="#2b2d31"/>
+<rect x="12" y="382" width="520" height="10" rx="0" fill="#2b2d31"/>
+<text x="364" y="419" fill="#f2f3f5" font-size="14" font-weight="650">Cancel</text>
+<rect x="428" y="396" width="81" height="36" rx="5" fill="#5865f2"/>
+<text x="442" y="419" fill="#ffffff" font-size="14" font-weight="650">Submit</text>
+</svg>

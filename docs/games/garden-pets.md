@@ -1,5 +1,7 @@
 # Rose Garden & Rose City Companions
 
+Visit `#virtual-pets` for companions and `#cooperative-rose-garden` to garden together.
+
 ## What it is
 
 Rose Garden is shared. Rose City Companions gives you a pet you can care for and dress.

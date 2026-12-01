@@ -1,5 +1,9 @@
 # PDX Events, Calendar & RSVPs
 
+Check `#upcoming-events-calendar` for upcoming events and `#pdx-queer-events-forum` for community event posts. In Member Hub, open the **Events** panel in `#your-community` for **Propose a Meetup**, **Pitch a Server Event**, **Visual Monthly Calendar**, **Full Agenda**, and **Download .ics**.
+
+![Events panel and Pitch a Server Event modal](/images/panel-events.svg)
+
 ## What it is
 
 Rose Guardian browses free and low-cost LGBTQ+ events and provides a visual calendar and agenda.

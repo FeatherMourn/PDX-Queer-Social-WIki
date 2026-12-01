@@ -2,7 +2,7 @@
 
 ## What it is
 
-Rules acceptance and CAPTCHA open the Entryway. The starter checklist unlocks Rose City membership.
+In the **Entryway**, open `#start-here` and read `#rose-city-rules`. **Join Guard** screens bot usernames associated with scams, lures, and adult promotions. Normal new accounts and accounts without profile pictures go straight to CAPTCHA. After CAPTCHA, finish the **7-step starter checklist** to unlock Rose City membership. The Entryway runs a **30-minute cleanup** for incomplete onboarding. Then open the [8-channel Member Hub](/start/member-hub).
 
 ## When to use it
 

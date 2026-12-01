@@ -1,5 +1,7 @@
 # Portland Pride Rank Cards & Leaderboards
 
+Open `#your-community` for progression shortcuts, `#leaderboard` for standings, and `#level-feed` for level updates.
+
 ## What it is
 
 Rank cards summarize XP and levels with badges and detail controls. Leaderboards show weekly, monthly and all-time views.

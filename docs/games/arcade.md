@@ -1,5 +1,7 @@
 # Cozy Arcade & Rose City Wrapped
 
+Open `#cozy-mini-games` for the arcade.
+
 ## What it is
 
 The Arcade panel opens Wordle, trivia, Rumble, a shared canvas, a Portland story and a personal year in review.

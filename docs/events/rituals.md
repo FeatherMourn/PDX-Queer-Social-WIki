@@ -1,5 +1,7 @@
 # Book Club, QOTD, Weekly Digest & Weather
 
+Find daily prompts in `#question-of-the-day`.
+
 ## What it is
 
 Recurring community rituals make it easy to join discussion at your own pace.

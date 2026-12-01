@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="476" viewBox="0 0 544 476" role="img" aria-labelledby="title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="title">Create an Exchange Listing</title>
+<rect x="0" y="0" width="544" height="476" rx="12" fill="#1e1f22"/>
+<rect x="12" y="12" width="520" height="452" rx="10" fill="#313338"/>
+<text x="36" y="51" fill="#f2f3f5" font-size="23" font-weight="700">Create an Exchange Listing</text>
+<text x="494" y="48" fill="#c5c7cd" font-size="18" font-weight="600">×</text>
+<text x="36" y="90" fill="#f2f3f5" font-size="13" font-weight="700">ITEM *</text>
+<rect x="36" y="99" width="472" height="42" rx="5" fill="#1e1f22"/>
+<text x="48" y="121" fill="#c5c7cd" font-size="14" font-weight="400">Oak side table from a Montavilla move</text>
+<text x="36" y="170" fill="#f2f3f5" font-size="13" font-weight="700">PRICE AND NEIGHBORHOOD *</text>
+<rect x="36" y="179" width="472" height="42" rx="5" fill="#1e1f22"/>
+<text x="48" y="201" fill="#c5c7cd" font-size="14" font-weight="400">$20 | Montavilla, near SE Stark</text>
+<text x="36" y="250" fill="#f2f3f5" font-size="13" font-weight="700">DESCRIPTION *</text>
+<rect x="36" y="259" width="472" height="78" rx="5" fill="#1e1f22"/>
+<text x="48" y="281" fill="#c5c7cd" font-size="14" font-weight="400">Light wear, fits on the 15 bus</text>
+<text x="36" y="361" fill="#c5c7cd" font-size="14" font-weight="400">Attach photos directly in the form.</text>
+<rect x="12" y="400" width="520" height="64" rx="10" fill="#2b2d31"/>
+<rect x="12" y="400" width="520" height="10" rx="0" fill="#2b2d31"/>
+<text x="364" y="437" fill="#f2f3f5" font-size="14" font-weight="650">Cancel</text>
+<rect x="428" y="414" width="81" height="36" rx="5" fill="#5865f2"/>
+<text x="442" y="437" fill="#ffffff" font-size="14" font-weight="650">Submit</text>
+</svg>

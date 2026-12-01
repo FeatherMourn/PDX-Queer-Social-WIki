@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="522" viewBox="0 0 544 522" role="img" aria-labelledby="title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="title">Support and Advice Post</title>
+<rect x="0" y="0" width="544" height="522" rx="12" fill="#1e1f22"/>
+<rect x="12" y="12" width="520" height="498" rx="10" fill="#313338"/>
+<text x="36" y="51" fill="#f2f3f5" font-size="23" font-weight="700">Support and Advice Post</text>
+<text x="494" y="48" fill="#c5c7cd" font-size="18" font-weight="600">×</text>
+<text x="36" y="90" fill="#f2f3f5" font-size="13" font-weight="700">POST TITLE *</text>
+<rect x="36" y="99" width="472" height="42" rx="5" fill="#1e1f22"/>
+<text x="48" y="121" fill="#c5c7cd" font-size="14" font-weight="400">Work burnout – just need to vent</text>
+<text x="36" y="170" fill="#f2f3f5" font-size="13" font-weight="700">WHAT IS ON YOUR MIND? *</text>
+<rect x="36" y="179" width="472" height="80" rx="5" fill="#1e1f22"/>
+<text x="48" y="201" fill="#c5c7cd" font-size="14" font-weight="400">Share as much or as little as feels safe. Use Discord</text>
+<text x="48" y="221" fill="#c5c7cd" font-size="14" font-weight="400">spoilers for heavy details.</text>
+<text x="36" y="288" fill="#f2f3f5" font-size="13" font-weight="700">HOW TO SUPPORT YOU AND CONTENT NOTES *</text>
+<rect x="36" y="297" width="472" height="64" rx="5" fill="#1e1f22"/>
+<text x="48" y="319" fill="#c5c7cd" font-size="14" font-weight="400">Please just listen | Optional notes: grief, no tough love</text>
+<text x="36" y="385" fill="#c5c7cd" font-size="14" font-weight="400">For urgent help, use Crisis Lifelines. The original poster</text>
+<text x="36" y="405" fill="#c5c7cd" font-size="14" font-weight="400">can use Close Thread at any time.</text>
+<rect x="12" y="446" width="520" height="64" rx="10" fill="#2b2d31"/>
+<rect x="12" y="446" width="520" height="10" rx="0" fill="#2b2d31"/>
+<text x="364" y="483" fill="#f2f3f5" font-size="14" font-weight="650">Cancel</text>
+<rect x="428" y="460" width="81" height="36" rx="5" fill="#5865f2"/>
+<text x="442" y="483" fill="#ffffff" font-size="14" font-weight="650">Submit</text>
+</svg>

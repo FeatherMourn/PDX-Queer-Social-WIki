@@ -2,6 +2,8 @@
 
 ## Rose Garden & Rose City Companions {#garden-pets}
 
+Visit `#virtual-pets` for companions and `#cooperative-rose-garden` to garden together.
+
 **What It Is**
 
 Rose Garden 2.0 is shared. Companions 2.0 gives you a pet you can care for and dress.
@@ -28,6 +30,8 @@ The species picker offers **Rainforest Crow**, **Mossy Frog**, **Stumptown Cat**
 The wardrobe offers **Pride Bandana**, **Tiny Raincoat**, **Witch Hat**, **Rose Crown**, **Stumptown Scarf**, **Flower Collar**, and **Cozy Beanie**. Use Rose Petals for purchases. In the slash picker, use `/pet shop` with the `list`, `buy`, or `equip` action.
 
 ## Cozy Arcade & Rose City Wrapped {#arcade}
+
+Open `#cozy-mini-games` for the arcade.
 
 **What It Is**
 

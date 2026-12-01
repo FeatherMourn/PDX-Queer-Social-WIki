@@ -1,5 +1,7 @@
 # Appreciation, Kudos & Roseboard
 
+See community appreciation in `#roseboard` or open **My Appreciation / Give a Rose** in `#your-community`.
+
 ## What it is
 
 Appreciation sends kudos to a member. Roseboard highlights eligible posts through rose reactions.

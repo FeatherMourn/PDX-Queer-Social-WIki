@@ -40,7 +40,7 @@ const sidebar = [
     ]
   },
   {
-    "text": "Posting in the 23 Forums",
+    "text": "Posting in the 28 Forums",
     "link": "/forums",
     "collapsed": true,
     "items": [
@@ -203,7 +203,7 @@ export default defineConfig({
         "link": "/start/member-hub"
       },
       {
-        "text": "23 Forums",
+        "text": "28 Forums",
         "link": "/forums"
       },
       {

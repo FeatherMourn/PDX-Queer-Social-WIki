@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="335" viewBox="0 0 716 335" role="img" aria-labelledby="title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="title">PDX Community Resources</title>
+<rect x="0" y="0" width="716" height="335" rx="12" fill="#1e1f22"/>
+<rect x="12" y="12" width="692" height="311" rx="10" fill="#2b2d31"/>
+<rect x="12" y="20" width="4" height="295" rx="2" fill="#e11d48"/>
+<text x="36" y="49" fill="#f2f3f5" font-size="25" font-weight="700"># PDX Community Resources</text>
+<text x="36" y="76" fill="#c5c7cd" font-size="15" font-weight="400">Find LGBTQIA+ affirming and local aid. Search results are private. Staff</text>
+<text x="36" y="97" fill="#c5c7cd" font-size="15" font-weight="400">review suggestions and corrections.</text>
+<rect x="36" y="113" width="644" height="1" rx="0" fill="#4e5058"/>
+<text x="36" y="145" fill="#c5c7cd" font-size="15" font-weight="600">Multnomah  ·  Washington  ·  Clackamas  ·  Clark</text>
+<rect x="36" y="160" width="74" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="183" fill="#ffffff" font-size="14" font-weight="650">Food</text>
+<rect x="118" y="160" width="81" height="36" rx="5" fill="#5865f2"/>
+<text x="132" y="183" fill="#ffffff" font-size="14" font-weight="650">Health</text>
+<rect x="207" y="160" width="101" height="36" rx="5" fill="#5865f2"/>
+<text x="221" y="183" fill="#ffffff" font-size="14" font-weight="650">Legal Aid</text>
+<rect x="36" y="205" width="128" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="228" fill="#ffffff" font-size="14" font-weight="650">Financial Aid</text>
+<rect x="172" y="205" width="90" height="36" rx="5" fill="#5865f2"/>
+<text x="186" y="228" fill="#ffffff" font-size="14" font-weight="650">Housing</text>
+<rect x="270" y="205" width="77" height="36" rx="5" fill="#5865f2"/>
+<text x="284" y="228" fill="#ffffff" font-size="14" font-weight="650">Crisis</text>
+<rect x="36" y="250" width="168" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="273" fill="#ffffff" font-size="14" font-weight="650">Search Directory</text>
+<rect x="212" y="250" width="186" height="36" rx="5" fill="#5865f2"/>
+<text x="226" y="273" fill="#ffffff" font-size="14" font-weight="650">Suggest a Resource</text>
+<rect x="406" y="250" width="177" height="36" rx="5" fill="#5865f2"/>
+<text x="420" y="273" fill="#ffffff" font-size="14" font-weight="650">Flag Outdated Info</text>
+</svg>

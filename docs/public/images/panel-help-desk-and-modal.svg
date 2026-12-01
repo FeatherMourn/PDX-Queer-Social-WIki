@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1126" height="412" viewBox="0 0 1126 412" role="img" aria-labelledby="title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="title">Staff Help Desk and New Help Desk Ticket</title>
+<rect x="0" y="0" width="1126" height="412" rx="12" fill="#1e1f22"/>
+<rect x="12" y="12" width="606" height="388" rx="10" fill="#2b2d31"/>
+<rect x="12" y="20" width="4" height="372" rx="2" fill="#e11d48"/>
+<text x="36" y="40" fill="#c5c7cd" font-size="13" font-weight="600">#staff-help-desk</text>
+<text x="36" y="74" fill="#f2f3f5" font-size="25" font-weight="700"># Staff Help Desk</text>
+<text x="36" y="101" fill="#c5c7cd" font-size="15" font-weight="400">Choose a private form to contact staff. Reports about another</text>
+<text x="36" y="122" fill="#c5c7cd" font-size="15" font-weight="400">member go to the high-priority queue.</text>
+<rect x="36" y="138" width="558" height="1" rx="0" fill="#4e5058"/>
+<rect x="36" y="151" width="261" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="174" fill="#ffffff" font-size="14" font-weight="650">Contact Staff / General Help</text>
+<rect x="305" y="151" width="279" height="36" rx="5" fill="#da373c"/>
+<text x="319" y="174" fill="#ffffff" font-size="14" font-weight="650">Report Someone (High Priority)</text>
+<rect x="36" y="196" width="256" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="219" fill="#ffffff" font-size="14" font-weight="650">Access and Verification Help</text>
+<rect x="300" y="196" width="181" height="36" rx="5" fill="#5865f2"/>
+<text x="314" y="219" fill="#ffffff" font-size="14" font-weight="650">Privacy / Takedown</text>
+<rect x="36" y="241" width="132" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="264" fill="#ffffff" font-size="14" font-weight="650">Report a Bug</text>
+<rect x="176" y="241" width="141" height="36" rx="5" fill="#5865f2"/>
+<text x="190" y="264" fill="#ffffff" font-size="14" font-weight="650">Give Feedback</text>
+<rect x="36" y="286" width="264" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="309" fill="#ffffff" font-size="14" font-weight="650">My Active and Recent Tickets</text>
+<rect x="308" y="286" width="151" height="36" rx="5" fill="#5865f2"/>
+<text x="322" y="309" fill="#ffffff" font-size="14" font-weight="650">Crisis Lifelines</text>
+<rect x="632" y="12" width="482" height="388" rx="10" fill="#313338"/>
+<text x="656" y="51" fill="#f2f3f5" font-size="23" font-weight="700">New Help Desk Ticket</text>
+<text x="1076" y="48" fill="#c5c7cd" font-size="18" font-weight="600">×</text>
+<text x="656" y="90" fill="#f2f3f5" font-size="13" font-weight="700">SUBJECT *</text>
+<rect x="656" y="99" width="434" height="42" rx="5" fill="#1e1f22"/>
+<text x="668" y="121" fill="#c5c7cd" font-size="14" font-weight="400">What do you need help with?</text>
+<text x="656" y="170" fill="#f2f3f5" font-size="13" font-weight="700">MESSAGE *</text>
+<rect x="656" y="179" width="434" height="111" rx="5" fill="#1e1f22"/>
+<text x="668" y="201" fill="#c5c7cd" font-size="14" font-weight="400">Describe what happened and what you need from</text>
+<text x="668" y="221" fill="#c5c7cd" font-size="14" font-weight="400">staff.</text>
+<rect x="632" y="336" width="482" height="64" rx="10" fill="#2b2d31"/>
+<rect x="632" y="336" width="482" height="10" rx="0" fill="#2b2d31"/>
+<text x="946" y="373" fill="#f2f3f5" font-size="14" font-weight="650">Cancel</text>
+<rect x="1010" y="350" width="81" height="36" rx="5" fill="#5865f2"/>
+<text x="1024" y="373" fill="#ffffff" font-size="14" font-weight="650">Submit</text>
+</svg>

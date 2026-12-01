@@ -12,7 +12,7 @@ Use it when joining or when you need to find your way back to the rules.
 
 1. Open **Welcome Home** or the Start Here panel.
 2. Choose **Read the Rose City Rules ↗** and read the current rules.
-3. Follow [Rules & CAPTCHA](/start/verification) to enter the Entryway. Use **Access Help** if you get stuck.
+3. Follow [Rules & CAPTCHA](/start/verification) to complete Entryway onboarding. Use **Access Help** if you get stuck.
 
 ::: info In Discord
 Welcome Home · Read the Rose City Rules ↗ · Access Help

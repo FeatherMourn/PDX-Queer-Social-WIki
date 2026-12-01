@@ -1,5 +1,16 @@
 # All 23 Guided Forum Launchers
 
+The server has **28 live forums**. In `#form-launchers`, **23 guided form launchers** are grouped into four cards:
+
+- **PDX Local Life and Community**
+- **Support, Identity and Wellness**
+- **Hobbies, Pets and Outdoors**
+- **Gaming, Media, Books and Server Voice**
+
+Other community forums include `#pdx-queer-events-forum`, `#the-rose-ballot-forum`, `#how-to-guides`, and `#community-partners-forum`.
+
+![Form Launchers 4-card overview](/images/panel-form-launchers.svg)
+
 ## What it is
 
 A pinned START HERE guide opens a topic-specific form that creates a forum post.
@@ -10,7 +21,7 @@ Use it for a new discussion, listing, recommendation, photo post or meetup in a 
 
 ## How to use it
 
-1. Open the forum and find its pinned **START HERE** post.
+1. Open `#form-launchers` or find the pinned **START HERE** post in the forum.
 2. Select the launcher button for your topic. Fill in the title and prompted details.
 3. Choose the tags offered by the form. Most launchers require at least one. Pet Pics can accept zero when no selectable tags are configured.
 4. Attach up to **four files** in the form if you want to include files. Check the content and photo consent before submitting.

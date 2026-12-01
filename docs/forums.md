@@ -1,4 +1,15 @@
-# Posting in the 23 Forums
+# Posting in the 28 Forums
+
+The server has **28 live forums**. In `#form-launchers`, **23 guided form launchers** are grouped into four cards:
+
+- **PDX Local Life and Community**
+- **Support, Identity and Wellness**
+- **Hobbies, Pets and Outdoors**
+- **Gaming, Media, Books and Server Voice**
+
+Other community forums include `#pdx-queer-events-forum`, `#the-rose-ballot-forum`, `#how-to-guides`, and `#community-partners-forum`.
+
+![Form Launchers 4-card overview](/images/panel-form-launchers.svg)
 
 ## All 23 Guided Forum Launchers {#launchers}
 
@@ -12,7 +23,7 @@ Use it for a new discussion, listing, recommendation, photo post or meetup in a 
 
 **How to Use It (Step-by-Step)**
 
-1. **Open** **#forum-post-hub** and choose from 23 one-click launchers, or find the pinned **START HERE** post in the forum.
+1. **Open** `#form-launchers` and choose from 23 one-click launchers, or find the pinned **START HERE** post in the forum.
 2. **Select the** launcher button for your topic. Fill in the title and prompted details.
 3. **Choose the** tags offered by the form. Most launchers require at least one. Pet Pics can accept zero when no selectable tags are configured.
 4. **Attach up** to **four files** in the form if you want to include files. Check the content and photo consent before submitting.
@@ -52,6 +63,10 @@ START HERE · guided modal · forum tags · attachment upload
 
 ## Meetups, Local Spots & Rose Exchange {#local}
 
+![Plan a PDX Meetup modal](/images/modal-forum-meetup.svg)
+
+![Create an Exchange Listing modal](/images/modal-forum-exchange.svg)
+
 **What It Is**
 
 Local launchers cover Portland meetup planning, venue recommendations, exchange listings and advocacy.
@@ -72,6 +87,8 @@ Use them when neighbors need practical details or a reliable source to act on.
 :::
 
 ## Support, Advice & Identity Discovery {#support}
+
+![Support and Advice Post modal](/images/modal-forum-support.svg)
 
 **What It Is**
 

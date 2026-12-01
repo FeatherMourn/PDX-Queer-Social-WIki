@@ -1,5 +1,9 @@
 # Creative, Gaming, Outdoors, Pets & Photos
 
+Open `#form-launchers` and look in **Hobbies, Pets and Outdoors** or **Gaming, Media, Books and Server Voice**.
+
+![Form Launchers 4-card overview](/images/panel-form-launchers.svg)
+
 ## What it is
 
 Topic launchers give art, games, media, trail reports and photos different prompts.

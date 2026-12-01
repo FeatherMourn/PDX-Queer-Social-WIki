@@ -14,7 +14,7 @@ Use it when joining or when you need to find your way back to the rules.
 
 1. **Open** **Welcome Home** or the Start Here panel.
 2. **Choose** **Read the Rose City Rules ↗** and read the current rules.
-3. **Follow** [Rules & CAPTCHA](/getting-started#verification) to enter the Entryway. Use **Access Help** if you get stuck.
+3. **Follow** [Rules & CAPTCHA](/getting-started#verification) to complete Entryway onboarding. Use **Access Help** if you get stuck.
 
 ::: info In Discord
 Welcome Home · Read the Rose City Rules ↗ · Access Help
@@ -24,7 +24,7 @@ Welcome Home · Read the Rose City Rules ↗ · Access Help
 
 **What It Is**
 
-Rules acceptance and CAPTCHA open the Entryway. The starter checklist unlocks Rose City membership.
+In the **Entryway**, open `#start-here` and read `#rose-city-rules`. **Join Guard** screens bot usernames associated with scams, lures, and adult promotions. Normal new accounts and accounts without profile pictures go straight to CAPTCHA. After CAPTCHA, finish the **7-step starter checklist** to unlock Rose City membership. The Entryway runs a **30-minute cleanup** for incomplete onboarding.
 
 **When You Use It**
 
@@ -46,7 +46,11 @@ I Agree & Enter Server · Text challenge · Quick Setup / Entryway Checklist · 
 
 **What It Is**
 
-The 10-channel Discord navigation hub for profile, discovery, events, progression and support.
+The 8-channel Member Hub contains `#invite-a-friend`, `#welcome-home`, `#community-rules`, `#your-profile`, `#your-community`, `#form-launchers`, `#staff-help-desk`, and `#server-directory`.
+
+![Your Profile panel](/images/panel-your-profile.svg)
+
+![Community panel](/images/panel-your-community.svg)
 
 **When You Use It**
 
@@ -55,10 +59,10 @@ Use it when you know what you want to do but do not know which channel or comman
 **How to Use It (Step-by-Step)**
 
 1. **Run** `/hub` in PDX Queer Social or open the Member Hub panel.
-2. **Choose** **My Profile & Roles** to edit your own information or **Find a Member Profile** to browse shared profiles.
-3. **Choose** **Show Me Around**, **Events & Meetups**, **Rank & XP**, or **Help Desk** for the relevant task.
+2. **Choose** **Set My Roles** in `#your-profile` to edit your own information or **Find a Member Profile** to browse shared profiles.
+3. **Choose** `#server-directory`, the **Events** or progression controls in `#your-community`, or `#staff-help-desk` for the relevant task.
 4. **Use** **Back** or **Member Hub** where offered to return to navigation.
 
 ::: info In Discord
-/hub · My Profile & Roles · Show Me Around · Events & Meetups · Help Desk
+/hub · #your-profile · #your-community · #server-directory · #staff-help-desk
 :::

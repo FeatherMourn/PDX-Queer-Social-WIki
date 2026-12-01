@@ -1,5 +1,9 @@
 # XP, Kudos & Roseboard
 
+Open `#your-community` for progression shortcuts, `#leaderboard` for standings, and `#level-feed` for level updates. Meet new members in `#first-blossoms-introduction` and join daily prompts in `#question-of-the-day`.
+
+![Community panel](/images/panel-your-community.svg)
+
 ## Portland Pride Rank Cards & Leaderboards {#rank}
 
 **What It Is**
@@ -22,6 +26,8 @@ Use them to check your activity or change whether you appear on the leaderboard.
 :::
 
 ## Appreciation, Kudos & Roseboard {#roses}
+
+See community appreciation in `#roseboard` or open **My Appreciation / Give a Rose** in `#your-community`.
 
 **What It Is**
 

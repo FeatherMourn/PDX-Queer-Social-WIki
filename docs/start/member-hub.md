@@ -2,7 +2,9 @@
 
 ## What it is
 
-The Discord navigation hub for profile, discovery, events, progression and support.
+The 8-channel Member Hub contains `#invite-a-friend`, `#welcome-home`, `#community-rules`, `#your-profile`, `#your-community`, `#form-launchers`, `#staff-help-desk`, and `#server-directory`.
+
+![Your Profile panel](/images/panel-your-profile.svg)
 
 ## When to use it
 
@@ -11,17 +13,19 @@ Use it when you know what you want to do but do not know which channel or comman
 ## How to use it
 
 1. Run `/hub` in PDX Queer Social or open the Member Hub panel.
-2. Choose **My Profile & Roles** to edit your own information or **Find a Member Profile** to browse shared profiles.
-3. Choose **Show Me Around**, **Events & Meetups**, **Rank & XP**, or **Help Desk** for the relevant task.
+2. Choose **Set My Roles** in `#your-profile` to edit your own information or **Find a Member Profile** to browse shared profiles.
+3. Choose `#server-directory`, the **Events** or progression controls in `#your-community`, or `#staff-help-desk` for the relevant task.
 4. Use **Back** or **Member Hub** where offered to return to navigation.
 
 ::: info In Discord
-/hub · My Profile & Roles · Show Me Around · Events & Meetups · Help Desk
+/hub · #your-profile · #your-community · #server-directory · #staff-help-desk
 :::
 
 ## Community panel
 
-Open **Community** in Member Hub for these shortcuts.
+Open `#your-community` in Member Hub for these shortcuts.
+
+![Community panel](/images/panel-your-community.svg)
 
 ### Quests & Progression {#quests-and-progression}
 

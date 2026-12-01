@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1084" height="448" viewBox="0 0 1084 448" role="img" aria-labelledby="title" font-family="Segoe UI, system-ui, sans-serif">
+<title id="title">Events and Pitch a Server Event</title>
+<rect x="0" y="0" width="1084" height="448" rx="12" fill="#1e1f22"/>
+<rect x="12" y="12" width="564" height="305" rx="10" fill="#2b2d31"/>
+<rect x="12" y="20" width="4" height="289" rx="2" fill="#e11d48"/>
+<text x="36" y="49" fill="#f2f3f5" font-size="25" font-weight="700"># Events</text>
+<text x="36" y="76" fill="#c5c7cd" font-size="15" font-weight="400">Propose a meetup or pitch a server event to staff. Open the</text>
+<text x="36" y="97" fill="#c5c7cd" font-size="15" font-weight="400">visual calendar, see the full agenda, or download this month’s</text>
+<text x="36" y="118" fill="#c5c7cd" font-size="15" font-weight="400">events.</text>
+<rect x="36" y="134" width="516" height="1" rx="0" fill="#4e5058"/>
+<rect x="36" y="147" width="171" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="170" fill="#ffffff" font-size="14" font-weight="650">Propose a Meetup</text>
+<rect x="215" y="147" width="197" height="36" rx="5" fill="#5865f2"/>
+<text x="229" y="170" fill="#ffffff" font-size="14" font-weight="650">Pitch a Server Event</text>
+<rect x="36" y="192" width="218" height="36" rx="5" fill="#5865f2"/>
+<text x="50" y="215" fill="#ffffff" font-size="14" font-weight="650">Visual Monthly Calendar</text>
+<rect x="262" y="192" width="119" height="36" rx="5" fill="#5865f2"/>
+<text x="276" y="215" fill="#ffffff" font-size="14" font-weight="650">Full Agenda</text>
+<rect x="389" y="192" width="131" height="36" rx="5" fill="#5865f2"/>
+<text x="403" y="215" fill="#ffffff" font-size="14" font-weight="650">Download .ics</text>
+<rect x="36" y="237" width="251" height="36" rx="5" fill="#4e5058"/>
+<text x="50" y="260" fill="#ffffff" font-size="14" font-weight="650">Upcoming Events Calendar ↗</text>
+<rect x="295" y="237" width="241" height="36" rx="5" fill="#4e5058"/>
+<text x="309" y="260" fill="#ffffff" font-size="14" font-weight="650">PDX Queer Events Forum ↗</text>
+<rect x="36" y="282" width="212" height="36" rx="5" fill="#4e5058"/>
+<text x="50" y="305" fill="#ffffff" font-size="14" font-weight="650">PDX Meetup Planning ↗</text>
+<rect x="256" y="282" width="191" height="36" rx="5" fill="#4e5058"/>
+<text x="270" y="305" fill="#ffffff" font-size="14" font-weight="650">Monthly Book Club ↗</text>
+<rect x="590" y="12" width="482" height="424" rx="10" fill="#313338"/>
+<text x="614" y="51" fill="#f2f3f5" font-size="23" font-weight="700">Pitch a Server Event</text>
+<text x="1034" y="48" fill="#c5c7cd" font-size="18" font-weight="600">×</text>
+<text x="614" y="90" fill="#f2f3f5" font-size="13" font-weight="700">Event name *</text>
+<rect x="614" y="99" width="434" height="42" rx="5" fill="#1e1f22"/>
+<text x="626" y="121" fill="#c5c7cd" font-size="14" font-weight="400">Rose City game night</text>
+<text x="614" y="170" fill="#f2f3f5" font-size="13" font-weight="700">Proposed date, time and time zone</text>
+<rect x="614" y="179" width="434" height="42" rx="5" fill="#1e1f22"/>
+<text x="626" y="201" fill="#c5c7cd" font-size="14" font-weight="400">Friday at 7 PM Pacific</text>
+<text x="614" y="250" fill="#f2f3f5" font-size="13" font-weight="700">Event idea and support needed *</text>
+<rect x="614" y="259" width="434" height="78" rx="5" fill="#1e1f22"/>
+<text x="626" y="281" fill="#c5c7cd" font-size="14" font-weight="400">Tell staff what you have in mind and what help you</text>
+<text x="626" y="301" fill="#c5c7cd" font-size="14" font-weight="400">need.</text>
+<rect x="590" y="372" width="482" height="64" rx="10" fill="#2b2d31"/>
+<rect x="590" y="372" width="482" height="10" rx="0" fill="#2b2d31"/>
+<text x="904" y="409" fill="#f2f3f5" font-size="14" font-weight="650">Cancel</text>
+<rect x="968" y="386" width="81" height="36" rx="5" fill="#5865f2"/>
+<text x="982" y="409" fill="#ffffff" font-size="14" font-weight="650">Submit</text>
+</svg>

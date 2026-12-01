@@ -1,5 +1,11 @@
 # Meetups, Local Spots & Rose Exchange
 
+Open **PDX Local Life and Community** in `#form-launchers` to plan a meetup or create an Exchange listing.
+
+![Plan a PDX Meetup modal](/images/modal-forum-meetup.svg)
+
+![Create an Exchange Listing modal](/images/modal-forum-exchange.svg)
+
 ## What it is
 
 Local launchers cover Portland meetup planning, venue recommendations, exchange listings and advocacy.

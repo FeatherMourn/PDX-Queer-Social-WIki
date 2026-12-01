@@ -1,6 +1,12 @@
 # PDX Events, Calendar & Rituals
 
+In Member Hub, open the **Events** panel in `#your-community` for **Propose a Meetup**, **Pitch a Server Event**, **Visual Monthly Calendar**, **Full Agenda**, and **Download .ics**.
+
+![Events panel and Pitch a Server Event modal](/images/panel-events.svg)
+
 ## PDX Events, Calendar & RSVPs {#calendar}
+
+Check `#upcoming-events-calendar` for upcoming events and `#pdx-queer-events-forum` for community event posts.
 
 **What It Is**
 
@@ -22,6 +28,8 @@ Use it to find an outing, export a month's calendar or update a meetup RSVP.
 :::
 
 ## Meetup Proposals, Event Pitches & Buddies {#meetups}
+
+Use `#pdx-meetup-chitchat` for conversation and `#pdx-meetup-planning-forum` for meetup proposals and logistics.
 
 **What It Is**
 
@@ -54,7 +62,7 @@ Use it to suggest a read, join a conversation, catch up or check Portland condit
 **How to Use It (Step-by-Step)**
 
 1. **Open the** **four-week Book Club** launcher to pitch a title, author and optional content warnings. Follow the current read or voting thread when posted.
-2. **Look for** the **Question of the Day** around **9 AM Pacific** or run `/qotd` for a prompt.
+2. **Look for** the **Question of the Day** in `#question-of-the-day` around **9 AM Pacific** or run `/qotd` for a prompt.
 3. **Look for** the **Weekly Digest** on **Sunday from 6 PM Pacific** when scheduled posting is active.
 4. **Run** `/weather` for Portland metro weather and air quality.
 

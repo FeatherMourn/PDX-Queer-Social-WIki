@@ -1,5 +1,9 @@
 # Suggest a Resource or Flag Outdated Info
 
+Open `#pdx-metro-community-resources` under **External Connections**. Filter by **Multnomah**, **Washington**, **Clackamas**, or **Clark**, or choose a category such as **Food**, **Health**, **Legal Aid**, **Financial Aid**, **Housing**, or **Crisis**. Use **Search Directory** to search privately, **Suggest a Resource** to add a listing, and **Flag Outdated Info** to request a correction. Use `#health-and-wellness-resources-forum` for community discussion.
+
+![PDX Community Resources panel](/images/panel-resources.svg)
+
 ## What it is
 
 The resource directory has separate feedback paths for new listings and corrections.

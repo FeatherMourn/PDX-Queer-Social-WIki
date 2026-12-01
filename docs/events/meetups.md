@@ -1,5 +1,9 @@
 # Meetup Proposals, Event Pitches & Buddies
 
+Use `#pdx-meetup-chitchat` for conversation and `#pdx-meetup-planning-forum` for meetup proposals and logistics. In Member Hub, open the **Events** panel in `#your-community` for **Propose a Meetup**, **Pitch a Server Event**, **Visual Monthly Calendar**, **Full Agenda**, and **Download .ics**.
+
+![Events panel and Pitch a Server Event modal](/images/panel-events.svg)
+
 ## What it is
 
 The Member Hub distinguishes a public meetup proposal, a private server event pitch and the buddy finder.

@@ -1,5 +1,7 @@
 # Voice Lounges & Accessibility
 
+Under **The Hangouts**, join **VC - Social Lounge**, **VC - The Gallery**, **VC - Movie & Stream**, **VC - Music Zone**, **VC - Quiet Work Space**, **Gaming Squad VC**, or **Create a Room**. The server also has **FEATHERS VC COME SAY HI !!!**. The **18+ After Hours** area has **nsfw- Champagne Room-VC**.
+
 ## Temporary Voice Rooms & Voice XP {#rooms}
 
 **What It Is**
