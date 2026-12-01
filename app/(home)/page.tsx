@@ -2,14 +2,17 @@ import Link from 'next/link';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 
 const modules = [
-  ['Profile & Privacy', 'Choose roles, write an intro, and manage what you share.', 'profiles-and-privacy'],
-  ['Community & Progression', 'Give roses, check quests, bingo, and track your rank.', 'xp-kudos-and-shop'],
-  ['Forum Launchers', 'Start conversations across 28 forums with 23 guided forms.', 'guided-forums'],
-  ['Staff Help Desk', 'Reach staff privately via Guardian Mail or track a ticket.', 'help-desk-and-safety'],
-  ['Events & Calendar', 'Browse the monthly calendar, .ics dates, and pitch meetups.', 'events-and-calendar'],
-  ['PDX Resources', 'Search local LGBTQIA+ affirming housing, clinics, and aid.', 'pdx-resources'],
-  ['Voice & Hangouts', 'Join lounges or spin up your own Create a Room VC.', 'voice-and-lounge'],
-  ['Mini-Games & Invites', 'Tend the Rose Garden, care for pets, play arcade games, or invite friends.', 'mini-games-and-invites'],
+  ['Profiles & Roles', 'Pick self-service roles, build your intro, or browse member profiles.', 'profiles-and-roles'],
+  ['Privacy & Settings', 'Control profile visibility, notifications, leaderboard display, and Roses.', 'privacy-and-settings'],
+  ['Forums & Launchers', 'Browse 27 active forums and post with 23 guided form launchers.', 'guided-forums'],
+  ['Events, Book Club & QOTD', 'Check the calendar, join Monthly Book Club, answer daily prompts, and view PDX weather.', 'events-and-book-club'],
+  ['XP, Level Feed & Leaderboards', 'See how chat, voice, quests, and bonuses generate XP and climb rankings.', 'xp-and-leaderboards'],
+  ['Roses, Quests & Petal Shop', 'Give Roses, check Roseboard highlights, complete bingo & quests, and customize rank cards.', 'roses-quests-and-shop'],
+  ['Pets, Garden & Mini-Games', 'Raise a Rose City companion, tend the shared garden, and play cozy games.', 'pets-garden-and-games'],
+  ['Inviting Friends', 'Create 1-Use Friend Passes, Meetup Passes, and manage active QR invites.', 'invites'],
+  ['Voice Channels & Music', 'Join Hangouts lounges, spawn Create a Room VCs, and queue songs with /music.', 'voice-and-lounge'],
+  ['PDX Resources', 'Search privately for LGBTQIA+ affirming housing, clinics, and local aid.', 'pdx-resources'],
+  ['Help Desk & Support', 'Contact staff privately via #staff-help-desk or check your ticket status.', 'help-desk-and-safety'],
 ];
 
 const links = [
@@ -20,14 +23,8 @@ const links = [
 
 const steps = [
   ['Read the rules and get verified', '/docs/start-here'],
-  ['Set up your roles and profile', '/docs/modules/profiles-and-privacy'],
+  ['Set up your roles and profile', '/docs/modules/profiles-and-roles'],
   ['Find a channel to say hello', '/docs/start-here/server-map'],
-];
-
-const programs = [
-  ['Programs Overview', '/docs/programs'],
-  ['Security & Moderation', '/docs/programs/security-and-moderation'],
-  ['Mission Control & Ops', '/docs/programs/mission-control-and-ops'],
 ];
 
 export default function HomePage() {
@@ -65,17 +62,6 @@ export default function HomePage() {
                 <ArrowUpRight className="size-4 shrink-0" aria-hidden="true" />
               </h3>
               <p>{description}</p>
-            </Link>
-          ))}
-        </div>
-      </section>
-      <section className="rg-home-section rg-programs">
-        <h2>System &amp; Programs</h2>
-        <div className="rg-grid rg-home-grid">
-          {programs.map(([label, href]) => (
-            <Link className="rg-tile rg-step-tile" key={href} href={href}>
-              <span>{label}</span>
-              <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
             </Link>
           ))}
         </div>

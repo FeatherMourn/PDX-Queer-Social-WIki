@@ -1,6 +1,6 @@
 ---
 title: "Command Syntax"
-description: "Find Rose Guardian slash commands, context menus, and Member Hub controls."
+description: "Find Rose Guardian slash commands, the Give a Rose context menu, and the Member Hub."
 ---
 
 <CommandDirectory />
@@ -8,19 +8,18 @@ description: "Find Rose Guardian slash commands, context menus, and Member Hub c
 <Callout title="How to open Rose Guardian actions">
 
 - **Slash commands.** Type `/` in Discord and choose a Rose Guardian command. Use `/help` to see the commands available to you or `/hub` to open the Member Hub. Brackets indicate optional arguments.
-- **Context menus.** Open a message menu and choose **Apps → Give a Rose** to thank its author. Staff can choose **Ban & Document** from a message or user menu and **Reverse Search Avatar** from a user menu.
-- **Persistent Member Hub.** Open a pinned panel in a Member Hub channel and select a button or menu option. Some controls open a private panel visible only to you. Others open a modal that you fill out and submit.
+- **Give a Rose.** Open a message menu and choose **Apps → Give a Rose** to thank its author.
 
 </Callout>
 
-## Member & Utility Slash Commands
+## Getting Started, Profiles & Local Life Commands
 
 | Syntax | What it does |
 | --- | --- |
 | `/help` | Show the commands available to you. |
 | `/hub` | Open the Member Hub. |
 | `/profile member` | View the profile details a member shares. |
-| `/resources [county] [category] [keyword]` | Search the local resource directory privately. |
+| `/resources` | Search the local resource directory privately. |
 | `/events` | Browse Portland-area events. |
 | `/weather` | Check Portland metro weather and air quality. |
 | `/qotd` | See a community question. |
@@ -30,7 +29,7 @@ description: "Find Rose Guardian slash commands, context menus, and Member Hub c
 | `/report` | Open a private report where configured. |
 | `/bug` | Report a bot issue. |
 
-## Progression, Community & Games Slash Commands
+## Progression, Appreciation & Mini-Games Commands
 
 | Syntax | What it does |
 | --- | --- |
@@ -49,46 +48,4 @@ description: "Find Rose Guardian slash commands, context menus, and Member Hub c
 | `/trivia` | Post a trivia question. |
 | `/rumble` | Open a Rumble lobby. |
 | `/canvas view`, `/canvas place x y color` | View the shared canvas or place a pixel. |
-| `/adventure view`, `/adventure vote choice`, `/adventure advance` | Read the current chapter or vote on what happens next. Staff can advance the chapter. |
-
-## Staff Moderation & Guardian Mail Commands
-
-| Syntax | What it does |
-| --- | --- |
-| `/quarantine member reason` | Remove and save a member's assignable roles. |
-| `/unquarantine member reason` | Restore a quarantined member's saved roles. |
-| `/warn member reason` | Issue a warning and record a strike. |
-| `/timeout member minutes reason` | Time out a member for the specified duration. |
-| `/kick member reason` | Remove a member from the server. |
-| `/ban member reason` | Ban a member from the server. |
-| `/strikes member` | View a member's strike history. |
-| `/qotd review` | Review or approve community question suggestions. |
-| `/ticket` | Open or manage Guardian Mail tickets. |
-| `/snippet` | Manage or send saved Guardian Mail replies. |
-| `/tester [action]` | Open or manage tester mode. Available to authorized testers and owners. |
-
-## Owner Operations Commands
-
-| Syntax | What it does |
-| --- | --- |
-| `/admin` | Open the owner dashboard. |
-| `/setup` | Open guided owner setup. |
-| `/roles` | Open interactive role picker menus. |
-| `/xp` | Adjust or reset XP and levels. |
-| `/ping` | Check whether the bot is online. |
-| `/status` | Check launch readiness. |
-| `/server-audit` | Export a private server audit. |
-| `/panic engage`, `/panic release` | Start or end emergency server lockdown. |
-
-## Member Hub Controls
-
-| Where | What to select |
-| --- | --- |
-| **#your-profile** | **Set My Roles** opens the role editor, **Settings & Privacy** opens visibility and notification controls, and **Find a Member Profile** opens a search panel with a member-name form. |
-| **#your-community** | **Write an Introduction** opens the Introduction Builder. **Quests & Progression** and **Community Bingo** offer reward claims. **Petal Shop** offers **Buy** and **Customize**, with forms for your tagline and color accent. |
-| **#form-launchers** | Select a forum to open its guided posting form. |
-| **#staff-help-desk** | **Contact Staff / General Help** opens a private ticket form. **My Active and Recent Tickets** lets you reply to or reopen a ticket. |
-
-**Quick Report** opens a private report where offered. **Close Thread** ends replies to a Support & Advice thread you opened. Join **Create a Room** in The Hangouts to open a temporary voice channel.
-
-See the [Member Hub guide](/docs/start-here/member-hub) for the full list of panel controls.
+| `/adventure view`, `/adventure vote choice` | Read the current chapter or vote on what happens next. |

@@ -154,7 +154,6 @@ const panels = {
     actions: [
       reply('1-Use Friend Pass', 'You receive a single-use Discord invite link and downloadable QR code in a private reply. It expires in 24 hours. For verified non-staff members, creation has a 5-minute cooldown and 3, 4, or 5 active slots at Levels 1, 20, and 50.'),
       reply('Meetup Pass', 'You receive a 5-use Discord invite link and downloadable QR code in a private reply. It expires in 7 days. For verified non-staff members, creation has a 5-minute cooldown and 3, 4, or 5 active slots at Levels 1, 20, and 50.'),
-      reply('Staff Event QR', 'Staff receive a 25-use Discord invite link and downloadable QR code in a private reply. It expires in 7 days.'),
       panel('My Active Invites / Revoke', 'My Active Invites / Revoke', 'Example: Meetup Pass (invite link) · 3 uses remaining · Expires in 6 days. Revoke applies to this invite. In Discord, your private list shows active links, maximum uses, and expiration times and offers Revoke All My Invites.',
         reply('Revoke', 'Revokes the selected invite. Its link and QR code can no longer be used.')),
       reply('Revoke All My Invites', 'Confirmation: This immediately revokes all active invite links you generated. Discord reports how many were revoked in a private reply.'),

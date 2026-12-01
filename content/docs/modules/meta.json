@@ -1,16 +1,19 @@
 {
-  "title": "Bot Modules",
+  "title": "Member Modules",
   "root": true,
   "icon": "LayoutGrid",
   "pages": [
     "index",
-    "profiles-and-privacy",
+    "profiles-and-roles",
+    "privacy-and-settings",
     "guided-forums",
-    "events-and-calendar",
-    "pdx-resources",
-    "xp-kudos-and-shop",
+    "events-and-book-club",
+    "xp-and-leaderboards",
+    "roses-quests-and-shop",
+    "pets-garden-and-games",
+    "invites",
     "voice-and-lounge",
-    "mini-games-and-invites",
+    "pdx-resources",
     "help-desk-and-safety"
   ]
 }

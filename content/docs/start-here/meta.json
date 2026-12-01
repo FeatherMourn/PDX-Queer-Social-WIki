@@ -1,10 +1,1 @@
-{
-  "title": "Start Here",
-  "root": true,
-  "icon": "Compass",
-  "pages": [
-    "index",
-    "server-map",
-    "member-hub"
-  ]
-}
+{"title":"Start Here","root":true,"icon":"Compass","pages":["index","server-map","member-hub","pluralkit-and-accessibility"]}

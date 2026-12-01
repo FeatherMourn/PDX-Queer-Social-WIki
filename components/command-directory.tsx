@@ -2,8 +2,7 @@
 
 import { useState } from 'react';
 
-type Audience = 'Member' | 'Staff' | 'Owner';
-type Entry = [category: string, action: string, description: string, usage: string, where: string, audience?: Audience];
+type Entry = [category: string, action: string, description: string, usage: string, where: string];
 
 const entries: Entry[] = [
   ["Getting Started","/help","Show the commands available to you","/help","Slash picker"],
@@ -37,36 +36,14 @@ const entries: Entry[] = [
   ["Games","/canvas place","Place one pixel","/canvas place x y color (coordinates 0–31)","Cozy Arcade"],
   ["Games","/adventure view","Read the current chapter","/adventure view","Cozy Arcade"],
   ["Games","/adventure vote","Vote on what happens next","/adventure vote choice (1–3)","Cozy Arcade"],
-  ["Games","/adventure advance","Advance to the next chapter","/adventure advance","Cozy Arcade","Staff"],
   ["Progression","/wrapped","Review your year privately","/wrapped [year]","Slash picker"],
   ["Support","/report","Open a private report where configured","/report","Staff Help Desk"],
   ["Support","/bug","Report a bot issue","/bug","Staff Help Desk"],
   ["Context Menus","Give a Rose","Thank a message author","Message menu → Apps → Give a Rose","Any eligible message"],
-  ["Context Menus","Ban & Document","Open the ban documentation form","User or message menu → Apps → Ban & Document","Discord context menu","Staff"],
-  ["Context Menus","Reverse Search Avatar","Open the avatar lookup","User menu → Apps → Reverse Search Avatar","Discord context menu","Staff"],
   ["Context & Buttons","Create a Room","Open a temporary voice channel","Join the Create a Room voice channel","The Hangouts"],
   ["Context & Buttons","Close Thread","End replies to a support thread you opened","Select Close Thread","Support & Advice thread"],
   ["Context & Buttons","Quick Report","Flag a concern privately","Select Quick Report on a supported surface","Supported bot surfaces"],
   ["Context & Buttons","New Ticket","Contact staff privately","Complete the help desk form","Guardian Mail"],
-  ["Moderation","/quarantine","Remove and save a member’s assignable roles","/quarantine member reason","Slash picker","Staff"],
-  ["Moderation","/unquarantine","Restore a quarantined member’s saved roles","/unquarantine member reason","Slash picker","Staff"],
-  ["Moderation","/warn","Issue a warning and record a strike","/warn member reason","Slash picker","Staff"],
-  ["Moderation","/timeout","Time out a member","/timeout member minutes reason","Slash picker","Staff"],
-  ["Moderation","/kick","Remove a member from the server","/kick member reason","Slash picker","Staff"],
-  ["Moderation","/ban","Ban a member from the server","/ban member reason","Slash picker","Staff"],
-  ["Moderation","/strikes","View a member’s strike history","/strikes member","Slash picker","Staff"],
-  ["Moderation","/qotd review","Review or approve community question suggestions","/qotd review (0 to list, or suggestion ID to approve)","Slash picker","Staff"],
-  ["Guardian Mail","/ticket","Open or manage a private ticket","Choose a subcommand such as open, reply, priority, note, or close","Staff Help Desk","Staff"],
-  ["Guardian Mail","/snippet","Manage or send saved replies","Choose list, add, delete, or send","Staff Help Desk","Staff"],
-  ["Operations","/admin","Open the owner dashboard","/admin","Slash picker","Owner"],
-  ["Operations","/setup","Open guided owner setup","/setup","Slash picker","Owner"],
-  ["Operations","/roles","Open interactive role picker menus","/roles","Slash picker","Owner"],
-  ["Operations","/xp","Adjust or reset XP and levels","Choose add, add-levels, remove, reset, or reset-server","Slash picker","Owner"],
-  ["Operations","/ping","Check whether the bot is online","/ping","Slash picker","Owner"],
-  ["Operations","/status","Check launch readiness","/status","Slash picker","Owner"],
-  ["Operations","/server-audit","Export a private server audit","/server-audit","Slash picker","Owner"],
-  ["Operations","/panic","Manage emergency server lockdown","/panic engage or /panic release","Slash picker","Owner"],
-  ["Operations","/tester","Open or manage tester mode","/tester [action] (open, status, on, off). Requires the tester role or owner access.","Slash picker"],
 ];
 
 const hubButtons: [where: string, actions: [label: string, description: string][]][] = [
@@ -157,7 +134,7 @@ export function CommandDirectory() {
   const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const results = entries.filter((entry) =>
     (category === 'All' || entry[0] === category) &&
-    terms.every((term) => `${entry.join(' ')} ${entry[5] ?? 'Member'}`.toLowerCase().includes(term)),
+    terms.every((term) => entry.join(' ').toLowerCase().includes(term)),
   );
 
   return (
@@ -174,13 +151,12 @@ export function CommandDirectory() {
         <div className="rg-table" tabIndex={0} role="region" aria-label="Command and button results">
           <table>
             <thead><tr>
-              {['Command / Action', 'Audience', 'What It Does', 'Usage / Options', 'Where'].map((heading) => <th key={heading} scope="col">{heading}</th>)}
+              {['Command / Action', 'What It Does', 'Usage / Options', 'Where'].map((heading) => <th key={heading} scope="col">{heading}</th>)}
             </tr></thead>
             <tbody>
-              {results.map(([, action, description, usage, where, audience = 'Member']) => (
+              {results.map(([, action, description, usage, where]) => (
                 <tr key={`${where}-${action}`}>
                   <th scope="row">{action.startsWith('/') ? <code>{action}</code> : action}</th>
-                  <td><span className="rg-audience" data-audience={audience}>{audience}</span></td>
                   <td>{description}</td><td>{usage}</td><td>{where}</td>
                 </tr>
               ))}
