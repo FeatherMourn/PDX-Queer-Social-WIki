@@ -1,12 +1,15 @@
 import Link from 'next/link';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 
 const modules = [
-  ['Profile & Privacy', 'Choose roles and manage what you share.', 'profile'],
-  ['Community & Progression', 'Give roses, check quests, and track your rank.', 'community'],
-  ['Forum Launchers', 'Start conversations with guided forms.', 'launchers'],
-  ['Staff Help Desk', 'Reach staff privately or track a ticket.', 'helpdesk'],
-  ['Events', 'Find Portland meetups and pitch server events.', 'events'],
-  ['PDX Resources', 'Find local, LGBTQIA+ affirming support.', 'resources'],
+  ['Profile & Privacy', 'Choose roles, write an intro, and manage what you share.', 'profiles-and-privacy'],
+  ['Community & Progression', 'Give roses, check quests, bingo, and track your rank.', 'xp-kudos-and-shop'],
+  ['Forum Launchers', 'Start conversations across 28 forums with 23 guided forms.', 'guided-forums'],
+  ['Staff Help Desk', 'Reach staff privately via Guardian Mail or track a ticket.', 'help-desk-and-safety'],
+  ['Events & Calendar', 'Browse the monthly calendar, .ics dates, and pitch meetups.', 'events-and-calendar'],
+  ['PDX Resources', 'Search local LGBTQIA+ affirming housing, clinics, and aid.', 'pdx-resources'],
+  ['Voice & Hangouts', 'Join lounges or spin up your own Create a Room VC.', 'voice-and-lounge'],
+  ['Mini-Games & Invites', 'Tend the Rose Garden, care for pets, play arcade games, or invite friends.', 'mini-games-and-invites'],
 ];
 
 const links = [
@@ -17,7 +20,7 @@ const links = [
 
 const steps = [
   ['Read the rules and get verified', '/docs/start-here'],
-  ['Set up your roles and profile', '/docs/modules/profile'],
+  ['Set up your roles and profile', '/docs/modules/profiles-and-privacy'],
   ['Find a channel to say hello', '/docs/start-here/server-map'],
 ];
 
@@ -36,15 +39,25 @@ export default function HomePage() {
       <section className="rg-home-section">
         <h2>First 5 Minutes</h2>
         <ol className="rg-grid rg-home-grid">
-          {steps.map(([label, href], index) => <li key={href}><Link className="rg-tile" href={href}><span aria-hidden="true">{index + 1}. </span>{label} <span aria-hidden="true">→</span></Link></li>)}
+          {steps.map(([label, href], index) => (
+            <li key={label}>
+              <Link className="rg-tile rg-step-tile" href={href}>
+                <span><span aria-hidden="true">{index + 1}. </span>{label}</span>
+                <ArrowRight className="size-4 shrink-0 text-[var(--color-fd-primary)]" aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
         </ol>
       </section>
       <section className="rg-home-section">
         <h2>Explore by Bot Module</h2>
-        <div className="rg-grid rg-home-grid">
+        <div className="rg-grid rg-modules-grid">
           {modules.map(([label, description, slug]) => (
             <Link className="rg-tile" key={slug} href={`/docs/modules/${slug}`}>
-              <h3>{label} <span aria-hidden="true">↗</span></h3>
+              <h3 className="flex items-center justify-between gap-2">
+                <span>{label}</span>
+                <ArrowUpRight className="size-4 shrink-0 text-[var(--color-fd-primary)]" aria-hidden="true" />
+              </h3>
               <p>{description}</p>
             </Link>
           ))}
