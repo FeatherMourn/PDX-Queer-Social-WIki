@@ -115,7 +115,7 @@ const panels = {
     ] },
   ],
   helpdesk: [{
-    title: 'Staff Help Desk', description: 'Choose a private form to contact staff. Reports about another member go to the high-priority queue.',
+    title: 'Staff Help Desk', description: 'Choose a private form for help or to report a concern. Reports about another member receive high priority.',
     actions: [
       ticket('Contact Staff / General Help'),
       ticket('Report Someone (High Priority)'),
@@ -133,7 +133,7 @@ const panels = {
     ],
   }],
   events: [{
-    title: 'Events', description: 'Propose a meetup or pitch a server event to staff. Open the visual calendar, see the full agenda, or download this month’s events.',
+    title: 'Events', description: 'Propose a meetup or pitch a server event privately. Open the visual calendar, see the full agenda, or download this month’s events.',
     actions: [
       launcher('Propose a Meetup', 'pdx-meetup'),
       form('Pitch a Server Event', 'Pitch a Server Event', limited('Event name', 100), limited('Proposed date, time and time zone', 150, '', false, true), limited('Event idea and support needed', 1500, '', true)),
@@ -152,15 +152,15 @@ const panels = {
   invite: [{
     title: 'Invite & QR Hub', description: 'Create and manage private Discord invite links and QR codes.',
     actions: [
-      reply('1-Use Friend Pass', 'You receive a single-use Discord invite link and downloadable QR code in a private reply. It expires in 24 hours. For verified non-staff members, creation has a 5-minute cooldown and 3, 4, or 5 active slots at Levels 1, 20, and 50.'),
-      reply('Meetup Pass', 'You receive a 5-use Discord invite link and downloadable QR code in a private reply. It expires in 7 days. For verified non-staff members, creation has a 5-minute cooldown and 3, 4, or 5 active slots at Levels 1, 20, and 50.'),
+      reply('1-Use Friend Pass', 'You receive a single-use Discord invite link and downloadable QR code in a private reply. It expires in 24 hours. Pass creation has a 5-minute cooldown and 3, 4, or 5 active slots at Levels 1, 20, and 50.'),
+      reply('Meetup Pass', 'You receive a 5-use Discord invite link and downloadable QR code in a private reply. It expires in 7 days. Pass creation has a 5-minute cooldown and 3, 4, or 5 active slots at Levels 1, 20, and 50.'),
       panel('My Active Invites / Revoke', 'My Active Invites / Revoke', 'Example: Meetup Pass (invite link) · 3 uses remaining · Expires in 6 days. Revoke applies to this invite. In Discord, your private list shows active links, maximum uses, and expiration times and offers Revoke All My Invites.',
         reply('Revoke', 'Revokes the selected invite. Its link and QR code can no longer be used.')),
       reply('Revoke All My Invites', 'Confirmation: This immediately revokes all active invite links you generated. Discord reports how many were revoked in a private reply.'),
     ],
   }],
   resources: [{
-    title: 'PDX Community Resources', description: 'Find LGBTQIA+ affirming and local aid. Search results are private. Staff review suggestions and corrections.',
+    title: 'PDX Community Resources', description: 'Find LGBTQIA+ affirming and local aid. Search results are private. You can suggest a resource or flag outdated information.',
     actions: [
       ...resourceTypes.map((type) => reply(type, `Your private ${type} directory results appear here.`, resourceChannel)),
       form('Search Directory', 'Search PDX Resources',

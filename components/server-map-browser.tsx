@@ -1,12 +1,15 @@
 ﻿'use client';
 
+import Link from 'next/link';
 import { useState } from 'react';
+import { channelWikiHref, cleanChannelTitle } from '@/lib/channel-slugs';
 import categories from '@/lib/server-channels.json';
 import { ChannelLink } from './channel-link';
 
-export function ServerMapBrowser() {
+export function ServerMapBrowser({ wikiPaths = [] }: { wikiPaths?: string[] }) {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('All');
+  const publishedPaths = new Set(wikiPaths);
   const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const results = categories
     .filter(({ name }) => category === 'All' || category === name)
@@ -33,7 +36,19 @@ export function ServerMapBrowser() {
           <section className="rg-tile" key={name}>
             <h3>{name}</h3>
             <div className="rg-filters">
-              {channels.map((channel) => <ChannelLink key={channel.id} id={channel.id} name={channel.name} />)}
+              {channels.map((channel) => {
+                const href = channelWikiHref(name, channel.name);
+                const title = cleanChannelTitle(channel.name);
+
+                return publishedPaths.has(href) ? (
+                  <Link key={channel.id} className="rg-channel" href={href}>
+                    <span aria-hidden="true">{channel.type === 'Voice' ? '🔊 ' : '#'}</span>
+                    {title}
+                  </Link>
+                ) : (
+                  <ChannelLink key={channel.id} id={channel.id} name={title} />
+                );
+              })}
             </div>
           </section>
         ))}

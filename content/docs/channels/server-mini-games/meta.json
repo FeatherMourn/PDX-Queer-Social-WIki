@@ -1,0 +1,10 @@
+{
+  "title": "Server Mini-Games",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "virtual-pets",
+    "cozy-mini-games",
+    "cooperative-rose-garden"
+  ]
+}

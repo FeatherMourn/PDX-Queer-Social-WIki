@@ -1,0 +1,10 @@
+{
+  "title": "The Culture Club",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "book-talk-the-social-hub",
+    "the-bookshelf-forum",
+    "monthly-book-club"
+  ]
+}

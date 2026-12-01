@@ -1,0 +1,11 @@
+{
+  "title": "Rose City Media & Sounds",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "media-and-music-chat",
+    "pdx-music-scene-forum",
+    "film-and-media-forum",
+    "musical-favs-forum"
+  ]
+}

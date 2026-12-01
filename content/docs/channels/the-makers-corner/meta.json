@@ -1,0 +1,10 @@
+{
+  "title": "The Maker's Corner",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "cooking-and-baking-forums",
+    "art-and-projects-forum",
+    "cosplay-and-fashion-forums"
+  ]
+}

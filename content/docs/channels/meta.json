@@ -1,0 +1,24 @@
+{
+  "title": "Discord Channels",
+  "root": true,
+  "icon": "Hash",
+  "pages": [
+    "index",
+    "the-entryway",
+    "member-hub",
+    "server-and-staff-support",
+    "external-connections",
+    "community-resources",
+    "the-rose-garden",
+    "server-mini-games",
+    "snapshot-gallery",
+    "pdx-local-life",
+    "after-hours-18-plus",
+    "outdoors-and-recreation",
+    "gaming-central",
+    "the-hangouts-vc",
+    "rose-city-media-and-sounds",
+    "the-culture-club",
+    "the-makers-corner"
+  ]
+}

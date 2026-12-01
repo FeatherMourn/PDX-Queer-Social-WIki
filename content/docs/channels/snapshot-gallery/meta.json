@@ -1,0 +1,11 @@
+{
+  "title": "Snapshot Gallery",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "server-meetup-photos",
+    "selfies-sfw-only",
+    "pet-pics-forum",
+    "pics-and-memes"
+  ]
+}

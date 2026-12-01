@@ -12,6 +12,11 @@ import { getMDXComponents } from '@/mdx-components';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
 import { basePath, getPageImageUrl, gitConfig } from '@/lib/shared';
+import { ServerMapBrowser } from '@/components/server-map-browser';
+
+const channelWikiPaths = source.getPages()
+  .filter((page) => page.slugs[0] === 'channels' && page.slugs.length === 3)
+  .map((page) => page.url);
 
 export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   const params = await props.params;
@@ -37,6 +42,7 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
           components={getMDXComponents({
             // this allows you to link to other pages with relative file paths
             a: createRelativeLink(source, page),
+            ServerMapBrowser: () => <ServerMapBrowser wikiPaths={channelWikiPaths} />,
           })}
         />
       </DocsBody>

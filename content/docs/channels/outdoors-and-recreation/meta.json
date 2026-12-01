@@ -1,0 +1,11 @@
+{
+  "title": "Outdoors & Recreation",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "nature-and-wildlife",
+    "gardening-and-plants",
+    "fitness-and-sports",
+    "hiking-and-gear"
+  ]
+}

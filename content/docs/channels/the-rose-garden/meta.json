@@ -1,0 +1,16 @@
+{
+  "title": "The Rose Garden",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "feathers-vc-come-say-hi",
+    "first-blossoms-introduction",
+    "question-of-the-day",
+    "general-chitchat",
+    "dating-and-love",
+    "deep-dive-topics",
+    "leaderboard",
+    "level-feed",
+    "roseboard"
+  ]
+}

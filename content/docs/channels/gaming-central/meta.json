@@ -1,0 +1,13 @@
+{
+  "title": "Gaming Central",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "gaming-social",
+    "mobile-gaymers",
+    "looking-for-group",
+    "video-game-forums",
+    "tabletop-and-ttrpg-forum",
+    "gaming-loot-and-news"
+  ]
+}

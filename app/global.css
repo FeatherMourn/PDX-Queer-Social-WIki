@@ -103,3 +103,25 @@ html > body[data-scroll-locked] {
 :is(.rg-home, .rg-directory, .rg-discord) :focus-visible { outline: 2px solid var(--color-fd-primary); outline-offset: 3px; }
 @media (max-width: 42rem) { .rg-home-grid { grid-template-columns: 1fr; } }
 
+:is(#nd-sidebar, #nd-sidebar-mobile) :is(button[data-collapsible-trigger], button[data-state][aria-expanded], a:has(> svg[data-icon])) {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  font-weight: 700;
+  color: var(--color-fd-muted-foreground);
+}
+
+:is(#nd-sidebar, #nd-sidebar-mobile) a[data-active] {
+  padding-block: 0.375rem;
+}
+
+:is(#nd-sidebar, #nd-sidebar-mobile) a[data-active] svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  opacity: 0.8;
+}
+
+:is(#nd-sidebar, #nd-sidebar-mobile) a[data-active="true"] svg {
+  color: var(--rg-sky-text);
+}
+

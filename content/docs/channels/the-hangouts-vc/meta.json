@@ -1,0 +1,14 @@
+{
+  "title": "The Hangouts (VC)",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "vc-social-lounge",
+    "vc-the-gallery",
+    "vc-movie-and-stream",
+    "vc-music-zone",
+    "vc-quiet-work-space",
+    "gaming-squad-vc",
+    "create-a-room"
+  ]
+}

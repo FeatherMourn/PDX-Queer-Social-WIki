@@ -1,0 +1,10 @@
+{
+  "title": "Community Resources",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "support-and-advice-forums",
+    "identity-discovery-forum",
+    "health-and-wellness-resources-forum"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "PDX Local Life",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "upcoming-events-calendar",
+    "pdx-queer-events-forum",
+    "pdx-meetup-chitchat",
+    "pdx-meetup-planning-forum",
+    "pdx-recommendations-forum",
+    "queer-advocacy-forum",
+    "the-rose-exchange"
+  ]
+}

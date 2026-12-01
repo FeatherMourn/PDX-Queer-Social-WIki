@@ -16,6 +16,7 @@ const modules = [
 ];
 
 const links = [
+  ['Browse Discord Channels', '/docs/channels'],
   ['New Member Start Here', '/docs/start-here'],
   ['Where Is Everything? (Server Map)', '/docs/start-here/server-map'],
   ['Command Cheat Sheet', '/docs/reference/commands'],

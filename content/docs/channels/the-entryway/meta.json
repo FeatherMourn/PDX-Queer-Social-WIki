@@ -1,0 +1,9 @@
+{
+  "title": "The Entryway",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "start-here",
+    "rose-city-rules"
+  ]
+}

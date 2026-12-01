@@ -5,10 +5,10 @@ export function baseOptions(): BaseLayoutProps {
   return {
     nav: { title: appName },
     links: [
-      { text: 'Start Here', url: '/docs/start-here', active: 'url' },
-      { text: 'Server Map', url: '/docs/start-here/server-map' },
-      { text: 'Member Modules', url: '/docs/modules' },
-      { text: 'Commands', url: '/docs/reference/commands' },
+      { text: 'Discord Channels', url: '/docs/channels', active: 'nested-url' },
+      { text: 'Start Here', url: '/docs/start-here', active: 'nested-url' },
+      { text: 'Member Modules', url: '/docs/modules', active: 'nested-url' },
+      { text: 'Commands', url: '/docs/reference/commands', active: 'url' },
     ],
   };
 }

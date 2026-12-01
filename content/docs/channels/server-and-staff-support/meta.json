@@ -1,0 +1,11 @@
+{
+  "title": "Server & Staff Support",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "announcements",
+    "server-suggestions-forum",
+    "the-rose-ballot-forum",
+    "how-to-guides"
+  ]
+}

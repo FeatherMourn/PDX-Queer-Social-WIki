@@ -1,0 +1,15 @@
+{
+  "title": "Member Hub",
+  "defaultOpen": true,
+  "collapsible": true,
+  "pages": [
+    "invite-a-friend",
+    "welcome-home",
+    "community-rules",
+    "your-profile",
+    "your-community",
+    "form-launchers",
+    "staff-help-desk",
+    "server-directory"
+  ]
+}
