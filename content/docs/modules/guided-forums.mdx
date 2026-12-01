@@ -3,7 +3,7 @@ title: "Guided Forums"
 description: "Start a post with the right fields, tags, and attachments."
 ---
 
-Open <ChannelLink id="1575111844991995934" name="form-launchers" /> or a forum’s pinned **START HERE** post. The 23 launchers below belong to four groups. The server has **28 live forums** in total, including browse-first destinations such as <ChannelLink id="1574448227560849489" name="pdx-queer-events-forum" />, <ChannelLink id="1486098739813810186" name="the-rose-ballot-forum" />, <ChannelLink id="1436830382539538484" name="how-to-guides" /> and <ChannelLink id="1490615139970318346" name="community-partners-forum" />. Use the [server map](/docs/start-here/server-map) to browse destinations beyond the launcher panel.
+Open <ChannelLink id="1575111844991995934" name="form-launchers" /> to find **four category cards with 23 launcher buttons**. Pick the destination for your post. A guided forum’s pinned **START HERE** post also has a launcher for that forum.
 
 <Cards>
   <Card title="PDX Local Life and Community" description="Meetup Planning, Recommendations, Rose Exchange, Queer Advocacy." />
@@ -14,70 +14,120 @@ Open <ChannelLink id="1575111844991995934" name="form-launchers" /> or a forum�
 
 <DiscordCard panelKey="launchers" />
 
-Fill in the prompted fields, then choose from the tags offered in Discord. Most launchers require a tag. Pet Pics can accept zero when no selectable tags are configured. Add up to four attachments after checking photo consent. Submit and follow the confirmation to your new post. If validation fails, correct the highlighted field and try again.
+1. **Open the modal.** Choose from the destination forum’s available tags, up to the maximum below. At least one is required. Pet Pics allows zero when no selectable tags are available.
+2. **Enter your details.** Complete the required fields and add any optional details. The combined fields below use a pipe (`|`) between parts.
+3. **Attach files if needed.** Add up to **4 files**, at most **10 MB each**. Confirm consent before sharing photos of other members.
+4. **Submit.** The bot creates the forum post and sends an ephemeral confirmation with a link that only you see. If validation fails, correct the entry and try again.
+
+For combined fields, enter both parts when required.
+
+- **Rose Exchange** requires `Price | Neighborhood`.
+- **PDX Meetup Planning** requires `Location and Access | When`. Enter `PENDING` for the time if it’s undecided. Enter the cost alone or use `Cost | Seat Cap`, such as `Free | 12`, to set a cap from 1 to 999.
+- **PDX Recommendations** takes a neighborhood and an optional link, as in `Neighborhood | Link`.
+- **Queer Advocacy** takes a source and an optional deadline, as in `Source | Deadline`.
+- **Hiking and Gear** requires `Difficulty | Pass`. Enter `No pass required` if applicable.
+- **Support and Advice** takes a support request and optional content notes. Use spaces around the pipe in `Support request | Content notes`.
 
 ![Four Forum Launcher groups](/images/panel-form-launchers.svg)
 ![Plan a PDX Meetup form](/images/modal-forum-meetup.svg)
 ![Support and Advice form](/images/modal-forum-support.svg)
 ![Rose Exchange listing form](/images/modal-forum-exchange.svg)
 
+## Launcher fields
+
+Numbers after each field are character limits. All 23 forms accept up to four optional attachments, 10 MB per file.
+
+| Member Hub button | Modal title | Required fields | Optional fields | Max tags |
+| --- | --- | --- | --- | --- |
+| PDX Meetup Planning | Plan a PDX Meetup | Activity Title (100)<br />Location, Access, and When (400)<br />Cost with optional Seat Cap (120) | None (optional attachments only) | 2 |
+| PDX Recommendations | Recommend a PDX Spot | Business (100)<br />Neighborhood and Optional Link (400)<br />Why and Accessibility (600) | None (optional attachments only) | 3 |
+| Rose Exchange | Create an Exchange Listing | Item (100)<br />Price and Neighborhood (160)<br />Description (800) | None (optional attachments only) | 1 |
+| Queer Advocacy | Share an Advocacy Action | Title (100)<br />Goal (600)<br />Source and Optional Deadline (400) | None (optional attachments only) | 2 |
+| Support and Advice | Support and Advice Post | Post title (100)<br />What is on your mind? (3000)<br />How to Support You and Content Notes (603) | None (optional attachments only) | 5 |
+| Identity Discovery / The Grove | Identity Discovery Post | Post title / Topic (100)<br />Your story or question (1200) | How we can support or celebrate you (200) | 3 |
+| Health and Wellness | Share a Health Resource | Resource or provider name and county (100)<br />Services and queer-affirming notes (1200)<br />Cost, insurance, or contact link (240) | None (optional attachments only) | 3 |
+| Pet Pics | Share Pet Pics | Pet name and species or breed (100)<br />Personality or funny moment (1200) | Age, quirks, or fun fact (200) | 3 |
+| Art and Projects | Art and Projects Showcase | Project title and medium or tools (100)<br />Process, story, or resources (1200) | Critique preference and socials (240) | 3 |
+| Cooking and Baking | Cooking and Baking Post | Dish name and prep or cook time (100)<br />Ingredients and steps or recipe notes (1200) | Dietary notes, swaps, and tips (240) | 4 |
+| Cosplay and Fashion | Cosplay and Fashion Post | Character, outfit, or prop title (100)<br />Materials, breakdown, or question (1200) | Con or event, credits, feedback preference (240) | 3 |
+| Fitness and Sports | Fitness and Sports Post | Activity, sport, or milestone title (100)<br />Routine, update, or question (1200) | Goals, gear, or feedback wanted (200) | 2 |
+| Hiking and Gear | Share Trail Beta | Trail and Region (100)<br />Difficulty and Pass (200)<br />Conditions (800) | None (optional attachments only) | 2 |
+| Meetup Photos | Share Meetup Photos | Meetup name and date (100)<br />Caption and favorite moment (1200)<br />Photo consent confirmation (200) | None (optional attachments only) | 2 |
+| Looking for Group | Start an LFG Squad | Game (100)<br />Platform, Time, and Voice Chat (300)<br />Seats (3) | None (optional attachments only) | 3 |
+| Video Games | Video Games Discussion | Game title and platform (100)<br />Thoughts, guide, or discussion prompt (1200) | Spoiler warning or co-op note (200) | 3 |
+| Tabletop and TTRPG | Tabletop and TTRPG Post | Game or system title (100)<br />Pitch, discussion, or table details (1200) | Schedule, in-person or VTT, and safety tools (240) | 3 |
+| PDX Music | PDX Music Scene Post | Artist, show, or band title (100)<br />Venue, date, genres, or instruments needed (1200) | Tickets, links, or contact info (240) | 2 |
+| Film and Media | Film and Media Post | Title, format, and where to watch (100)<br />Review, hot take, or discussion prompt (1200) | Spoiler level and content notes (200) | 2 |
+| Musical Favs | Share a Music Favorite | Artist, album, track, or playlist (100)<br />Why you love it and standout tracks (1200) | Genre, vibe, and streaming link (240) | 2 |
+| The Bookshelf | Bookshelf Post | Book, author, or piece title (100)<br />Review, excerpt, or discussion prompt (1200) | Spoilers, content notes, or feedback wanted (240) | 2 |
+| Book Club | Pitch a Book | Book + Author (100)<br />Pitch (800) | Content Warnings (300) | 3 |
+| Server Suggestions | Submit a Suggestion | Title (100)<br />Why (1200) | Impact and Who Would Benefit (600) | 1 (plus automatic Pending) |
+
+<Callout title="Support & Advice">
+The original poster can select **Close Thread**. **Crisis Lifelines** opens a private contact card.
+</Callout>
+
 ## Browse forums by category
 
-The channel inventory includes 27 forum links. Open the server in Discord to see any additional forums your roles grant access to.
+The 27 active forums below include 23 guided destinations and four browse or automated forums. For text and voice channels, see the [server map](/docs/start-here/server-map).
 
 ### Server & Staff Support
 
-- <ChannelLink id="1438941440754323610" name="server-suggestions-forum" />
-- <ChannelLink id="1486098739813810186" name="the-rose-ballot-forum" />
-- <ChannelLink id="1436830382539538484" name="how-to-guides" />
+- <ChannelLink id="1438941440754323610" name="server-suggestions-forum" /> — Suggest server improvements and follow their review status.
+- <ChannelLink id="1486098739813810186" name="the-rose-ballot-forum" /> — Browse official server ballots and vote when a ballot is open.
+- <ChannelLink id="1436830382539538484" name="how-to-guides" /> — Browse guides to Discord and server features.
 
 ### External Connections
 
-- <ChannelLink id="1490615139970318346" name="community-partners-forum" />
+- <ChannelLink id="1490615139970318346" name="community-partners-forum" /> — Discover community partner organizations and their resources.
 
 ### Community Resources
 
-- <ChannelLink id="1475031185007710319" name="support-and-advice-forums" />
-- <ChannelLink id="1490600029621063740" name="identity-discovery-forum" />
-- <ChannelLink id="1433803717181833258" name="health-and-wellness-resources-forum" />
+- <ChannelLink id="1475031185007710319" name="support-and-advice-forums" /> — Ask for advice or a listening ear and tell others what kind of support would help.
+- <ChannelLink id="1490600029621063740" name="identity-discovery-forum" /> — Share identity questions, experiences, and milestones in The Grove.
+- <ChannelLink id="1433803717181833258" name="health-and-wellness-resources-forum" /> — Share queer-affirming providers, services, and wellness resources.
 
 ### Snapshot Gallery
 
-- <ChannelLink id="1490615748983525376" name="server-meetup-photos" />
-- <ChannelLink id="1463598871979757670" name="pet-pics-forum" />
+- <ChannelLink id="1490615748983525376" name="server-meetup-photos" /> — Share photos and memories from server meetups with consent from everyone pictured.
+- <ChannelLink id="1463598871979757670" name="pet-pics-forum" /> — Share pet photos and tell other members about your companions.
 
 ### PDX Local Life
 
-- <ChannelLink id="1574448227560849489" name="pdx-queer-events-forum" />
-- <ChannelLink id="1433784914964385902" name="pdx-meetup-planning-forum" />
-- <ChannelLink id="1433798122458452089" name="pdx-recommendations-forum" />
-- <ChannelLink id="1433784230113972274" name="queer-advocacy-forum" />
-- <ChannelLink id="1499170857455714395" name="the-rose-exchange" />
+- <ChannelLink id="1574448227560849489" name="pdx-queer-events-forum" /> — Browse automated listings for LGBTQ+ events around Portland.
+- <ChannelLink id="1433784914964385902" name="pdx-meetup-planning-forum" /> — Organize local meetups, share logistics, and collect RSVPs.
+- <ChannelLink id="1433798122458452089" name="pdx-recommendations-forum" /> — Recommend Portland-area businesses and places with accessibility details.
+- <ChannelLink id="1433784230113972274" name="queer-advocacy-forum" /> — Share local queer advocacy opportunities and explain how members can take action.
+- <ChannelLink id="1499170857455714395" name="the-rose-exchange" /> — Buy, sell, trade, give away, or request items from Portland neighbors.
 
 ### Outdoors & Recreation
 
-- <ChannelLink id="1524460581833412749" name="fitness-and-sports" />
-- <ChannelLink id="1524469659263570031" name="hiking-and-gear" />
+- <ChannelLink id="1524460581833412749" name="fitness-and-sports" /> — Discuss fitness and sports, ask questions, and share milestones.
+- <ChannelLink id="1524469659263570031" name="hiking-and-gear" /> — Share trail conditions, pass requirements, and outdoor gear tips.
 
 ### Gaming Central
 
-- <ChannelLink id="1488559710675140830" name="looking-for-group" />
-- <ChannelLink id="1436889131228594328" name="video-game-forums" />
-- <ChannelLink id="1433800433897312326" name="tabletop-and-ttrpg-forum" />
+- <ChannelLink id="1488559710675140830" name="looking-for-group" /> — Recruit players for a specific session and share timing, platform, and seat details.
+- <ChannelLink id="1436889131228594328" name="video-game-forums" /> — Discuss video games, share guides, and trade play tips.
+- <ChannelLink id="1433800433897312326" name="tabletop-and-ttrpg-forum" /> — Discuss tabletop games and RPGs or pitch sessions and campaigns.
 
 ### Rose City Media & Sounds
 
-- <ChannelLink id="1486094509216366684" name="pdx-music-scene-forum" />
-- <ChannelLink id="1490619840526942319" name="film-and-media-forum" />
-- <ChannelLink id="1441607047412973598" name="musical-favs-forum" />
+- <ChannelLink id="1486094509216366684" name="pdx-music-scene-forum" /> — Share Portland-area shows, gigs, local artists, and opportunities for musicians.
+- <ChannelLink id="1490619840526942319" name="film-and-media-forum" /> — Discuss films and other media, share reviews, and tell members where to watch.
+- <ChannelLink id="1441607047412973598" name="musical-favs-forum" /> — Recommend favorite artists, albums, tracks, and playlists.
 
 ### The Culture Club
 
-- <ChannelLink id="1433800293329670194" name="the-bookshelf-forum" />
-- <ChannelLink id="1490627752968060968" name="monthly-book-club" />
+- <ChannelLink id="1433800293329670194" name="the-bookshelf-forum" /> — Discuss books, share reviews or excerpts, and share your own writing.
+- <ChannelLink id="1490627752968060968" name="monthly-book-club" /> — Pitch future reads and join the automated monthly nominations, ballot, and discussions.
 
 ### The Maker's Corner
 
-- <ChannelLink id="1487871788108091462" name="cooking-and-baking-forums" />
-- <ChannelLink id="1433800141118116074" name="art-and-projects-forum" />
-- <ChannelLink id="1475024196651450429" name="cosplay-and-fashion-forums" />
+- <ChannelLink id="1487871788108091462" name="cooking-and-baking-forums" /> — Share recipes, cooking techniques, and dietary substitutions.
+- <ChannelLink id="1433800141118116074" name="art-and-projects-forum" /> — Show your art and projects, explain your process, and ask for feedback.
+- <ChannelLink id="1475024196651450429" name="cosplay-and-fashion-forums" /> — Share costumes, outfits, and props along with build details and credits.
+
+### Historical forum and archive context
+
+An earlier server audit listed **#upcoming-server-events-forum** under **The Rose Garden**, bringing the historical and active forum inventory to 28. Find current listings in [Events & Calendar](/docs/modules/events-and-calendar). **Guardian Mail** handles private staff tickets and their archive. See [Help Desk & Safety](/docs/modules/help-desk-and-safety) for staff follow-up.

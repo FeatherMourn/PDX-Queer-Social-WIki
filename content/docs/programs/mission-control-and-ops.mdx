@@ -1,0 +1,32 @@
+---
+title: "Mission Control & Ops"
+description: "Local web cockpit, automated background services, diagnostics, and MCP automation."
+---
+
+## Mission Control 2.0 Web Cockpit
+
+Mission Control runs at `localhost:5000`.
+
+- **Guardian Mail Inbox 3.0** supports case triage queues, claiming and unclaiming cases, replies, priority controls, and transcript access through `/guardian-mail` and `/api/guardian-mail/...`.
+- **Forensics 2.0** shows security telemetry, strikes and bursts from the past **24 hours**, and member dossiers.
+- **PDX Scout & Community Resources** supports event queue approval at `/pdx-community` and `/api/scout/events/...`, plus resource verification and automated link health checks at `/api/resources/...`.
+- **Wiki Studio & Directory Sync** handles drafts and live synchronization through `/wiki`, `/api/wiki/articles`, and `/api/wiki/sync`. `DirectoryWikiSyncService` backs the sync.
+
+## Automated Background Programs
+
+- `ThreadKeeperService` runs a Quartz sweep every **minute** and uses `thread-keeper.sqlite` to keep essential threads and forum posts unarchived.
+- `IncompleteProfileNudgeService` sends periodic Entryway Checklist reminders with a **14-day cooldown** and a grace window through **January 1, 2027**.
+- Community automation includes `CommunityCalendarService`, `BookClubAutopilotService`, `QotdSchedulerService`, `WeeklyDigestService`, `PdxWeatherAlertService`, `RoseChapterWorker`, and `RoseversaryWorker`.
+- Automated SQLite backups run nightly at **3:00 AM**.
+
+## Owner Diagnostics & Tester Mode
+
+Owner operations include `/status`, `/server-audit`, `/admin`, `/setup`, `/roles`, `/xp`, and `/ping`. `BotTesterModeService` provides `/tester` for authorized testers and owners.
+
+## Loopback MCP Bridge
+
+`RoseGuardian-MCP-Bridge` is a localhost-only JSON-RPC 2.0 administration bridge with **14 tools**.
+
+- `get_bot_status`, `get_security_status`, `get_recent_errors`, `inspect_member`, and `send_staff_notice`
+- `list_channels`, `get_channel_messages`, `manage_channel`, `manage_message`, and `purge_user_content`
+- `manage_roles`, `manage_permissions`, `manage_member`, and `manage_bot_message`

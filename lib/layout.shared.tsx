@@ -9,6 +9,7 @@ export function baseOptions(): BaseLayoutProps {
       { text: 'Server Map', url: '/docs/start-here/server-map' },
       { text: 'Bot Modules', url: '/docs/modules' },
       { text: 'Commands', url: '/docs/reference/commands' },
+      { text: 'Programs & Ops', url: '/docs/programs' },
     ],
     githubUrl: `https://github.com/${gitConfig.user}/${gitConfig.repo}`,
   };

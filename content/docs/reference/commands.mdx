@@ -1,87 +1,94 @@
 ---
 title: "Command Syntax"
-description: "Search and filter the member-facing commands, buttons, and context actions."
+description: "Find Rose Guardian slash commands, context menus, and Member Hub controls."
 ---
 
 <CommandDirectory />
 
-Use Discord’s slash picker to run a command. Brackets indicate optional arguments. Run `/help` to see the commands available to you.
+<Callout title="How to open Rose Guardian actions">
 
-## Command syntax
+- **Slash commands.** Type `/` in Discord and choose a Rose Guardian command. Use `/help` to see the commands available to you or `/hub` to open the Member Hub. Brackets indicate optional arguments.
+- **Context menus.** Open a message menu and choose **Apps → Give a Rose** to thank its author. Staff can choose **Ban & Document** from a message or user menu and **Reverse Search Avatar** from a user menu.
+- **Persistent Member Hub.** Open a pinned panel in a Member Hub channel and select a button or menu option. Some controls open a private panel visible only to you. Others open a modal that you fill out and submit.
 
-### Getting Started
+</Callout>
 
-| Syntax | Purpose |
+## Member & Utility Slash Commands
+
+| Syntax | What it does |
 | --- | --- |
-| `/help` | Show the commands available to you |
-| `/hub` | Open the Member Hub |
+| `/help` | Show the commands available to you. |
+| `/hub` | Open the Member Hub. |
+| `/profile member` | View the profile details a member shares. |
+| `/resources [county] [category] [keyword]` | Search the local resource directory privately. |
+| `/events` | Browse Portland-area events. |
+| `/weather` | Check Portland metro weather and air quality. |
+| `/qotd` | See a community question. |
+| `/music` | Open Rose Lounge. |
+| `/invite` | Generate a personal invite link and QR code. |
+| `/wrapped [year]` | Review your year privately. |
+| `/report` | Open a private report where configured. |
+| `/bug` | Report a bot issue. |
 
-### Profile
+## Progression, Community & Games Slash Commands
 
-| Syntax | Purpose |
+| Syntax | What it does |
 | --- | --- |
-| `/profile member` | View a member’s shared profile |
+| `/rank [member]` | View your rank card or another member's. |
+| `/leaderboard [hidden]` | Browse rankings or change your visibility. |
+| `/appreciation` | Open your private appreciation panel. |
+| `/kudos member [note]` | Give a member a Rose with an optional note. |
+| `/quests` | View daily and weekly goals and claim rewards. |
+| `/bingo` | Open your monthly Community Bingo card. |
+| `/passport` | View stamps or record event attendance. |
+| `/shop` | Browse or buy rank cosmetics. |
+| `/prestige` | Earn a permanent Prestige Star when eligible. |
+| `/pet adopt species name`, `/pet status`, `/pet care action`, `/pet visit friend`, `/pet shop action [cosmetic]` | Adopt or care for a companion, visit a friend's pet, or browse pet cosmetics. |
+| `/garden view`, `/garden water`, `/garden sun`, `/garden plant` | View or tend the shared garden. |
+| `/wordle` | Play the daily puzzle privately. |
+| `/trivia` | Post a trivia question. |
+| `/rumble` | Open a Rumble lobby. |
+| `/canvas view`, `/canvas place x y color` | View the shared canvas or place a pixel. |
+| `/adventure view`, `/adventure vote choice`, `/adventure advance` | Read the current chapter or vote on what happens next. Staff can advance the chapter. |
 
-### Progression
+## Staff Moderation & Guardian Mail Commands
 
-| Syntax | Purpose |
+| Syntax | What it does |
 | --- | --- |
-| `/rank [member]` | See a rank card |
-| `/leaderboard [hidden]` | Browse rankings or change visibility |
-| `/appreciation` | Open your private kudos panel |
-| `/kudos member [note]` | Give a member a Rose |
-| `/quests` | View daily and weekly goals and claim rewards |
-| `/bingo` | Open your monthly Community Bingo card |
-| `/passport` | View stamps or record event attendance |
-| `/shop` | Browse or buy rank cosmetics |
-| `/prestige` | Earn a permanent Prestige Star |
-| `/wrapped [year]` | Review your year privately |
+| `/quarantine member reason` | Remove and save a member's assignable roles. |
+| `/unquarantine member reason` | Restore a quarantined member's saved roles. |
+| `/warn member reason` | Issue a warning and record a strike. |
+| `/timeout member minutes reason` | Time out a member for the specified duration. |
+| `/kick member reason` | Remove a member from the server. |
+| `/ban member reason` | Ban a member from the server. |
+| `/strikes member` | View a member's strike history. |
+| `/qotd review` | Review or approve community question suggestions. |
+| `/ticket` | Open or manage Guardian Mail tickets. |
+| `/snippet` | Manage or send saved Guardian Mail replies. |
+| `/tester [action]` | Open or manage tester mode. Available to authorized testers and owners. |
 
-### Local Life
+## Owner Operations Commands
 
-| Syntax | Purpose |
+| Syntax | What it does |
 | --- | --- |
-| `/resources [county] [category] [keyword]` | Search local resources privately |
-| `/events` | Browse Portland-area events |
-| `/weather` | Check Portland metro weather and air quality |
+| `/admin` | Open the owner dashboard. |
+| `/setup` | Open guided owner setup. |
+| `/roles` | Open interactive role picker menus. |
+| `/xp` | Adjust or reset XP and levels. |
+| `/ping` | Check whether the bot is online. |
+| `/status` | Check launch readiness. |
+| `/server-audit` | Export a private server audit. |
+| `/panic engage`, `/panic release` | Start or end emergency server lockdown. |
 
-### Community
+## Member Hub Controls
 
-| Syntax | Purpose |
+| Where | What to select |
 | --- | --- |
-| `/music` | Open Rose Lounge |
-| `/qotd` | See a community question |
-| `/invite` | Generate a personal QR invite |
+| **#your-profile** | **Set My Roles** opens the role editor, **Settings & Privacy** opens visibility and notification controls, and **Find a Member Profile** opens a search panel with a member-name form. |
+| **#your-community** | **Write an Introduction** opens the Introduction Builder. **Quests & Progression** and **Community Bingo** offer reward claims. **Petal Shop** offers **Buy** and **Customize**, with forms for your tagline and color accent. |
+| **#form-launchers** | Select a forum to open its guided posting form. |
+| **#staff-help-desk** | **Contact Staff / General Help** opens a private ticket form. **My Active and Recent Tickets** lets you reply to or reopen a ticket. |
 
-### Games
+**Quick Report** opens a private report where offered. **Close Thread** ends replies to a Support & Advice thread you opened. Join **Create a Room** in The Hangouts to open a temporary voice channel.
 
-| Syntax | Purpose |
-| --- | --- |
-| `/pet adopt species name` / `/pet status` / `/pet care action` / `/pet visit friend` / `/pet shop action [cosmetic]` | Adopt and care for a companion |
-| `/garden` | Open the shared garden |
-| `/wordle` | Play the daily puzzle privately |
-| `/trivia` | Post a trivia question |
-| `/rumble` | Open a Rumble lobby |
-| `/canvas view` / `/canvas place x y color` | View or place a pixel on the shared canvas |
-| `/adventure view` / `/adventure vote choice` | Read the current chapter or vote |
-
-### Support
-
-| Syntax | Purpose |
-| --- | --- |
-| `/report` | Open a private report where configured |
-| `/bug` | Report a bot issue |
-
-## Buttons & Context Menu
-
-| Action | How to open or use it | Where |
-| --- | --- | --- |
-| Give a Rose | Message menu → Apps → Give a Rose | Any eligible message |
-| Create a Room | Join the Create a Room voice channel | The Hangouts |
-| Close Thread | Select Close Thread | Support & Advice thread |
-| Quick Report | Select Quick Report on a supported surface | Supported bot surfaces |
-| Write an Introduction | Open the introduction form | Community |
-| Quests & Progression | Refresh or Claim | Community |
-| Petal Shop | Buy or Customize | Community |
-| Community Bingo | Claim when available | Community |
-| New Ticket | Complete the help desk form | Guardian Mail |
+See the [Member Hub guide](/docs/start-here/member-hub) for the full list of panel controls.

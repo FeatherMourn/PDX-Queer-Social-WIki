@@ -9,7 +9,7 @@ export function Provider({ children }: { children: ReactNode }) {
     : '/api/search';
 
   return (
-    <RootProvider search={{ options: { type: 'static', api } }}>
+    <RootProvider theme={{ defaultTheme: 'dark' }} search={{ options: { type: 'static', api } }}>
       {children}
     </RootProvider>
   );

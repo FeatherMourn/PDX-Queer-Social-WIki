@@ -1,0 +1,26 @@
+---
+title: "Security & Moderation"
+description: "How Rose Guardian protects verification, channels, and community safety."
+---
+
+## Join & Entryway Defenses
+
+- `JoinGuardService` screens incoming usernames and join risk signals, then logs join-guard events to <ChannelLink id="1435354235788202095" name="join-guard" />.
+- `JoinRaidDefenseService` monitors join bursts and coordinates automatic raid protection.
+- `NewAccountTrustGateService` checks account age and trust thresholds before allowing full participation.
+- `UnverifiedEntrywayCleanupService` removes accounts that remain unverified in the entryway after **30 minutes**.
+
+## Active Channel, Content & Identity Shields
+
+- `ContentModerationShieldService` applies content safety checks, `PhishingThreatIntelService` tracks phishing threats, and `CrossChannelSpamGuardService` detects spam across channels.
+- `WebhookGuardService` guards against webhook abuse, and `AntiNukeProtectionService` helps protect the server from destructive activity.
+- `ProfileNicknameSentryService` monitors profile and nickname changes. `PluralKitProxyService` supports **PluralKit Option A** proxy compatibility alongside Rose Guardian safety checks.
+
+## Staff Enforcement & Incident Tools
+
+- `QuarantineService` saves and removes assignable roles with `/quarantine member reason` and restores the saved roles with `/unquarantine member reason`.
+- `InfractionStrikeService` provides structured strike logging and moderation actions through `/warn`, `/timeout`, `/kick`, `/ban`, and `/strikes`.
+- `BanDocumentationService` powers **Apps → Ban & Document**. `AvatarInspectorService` powers **Apps → Reverse Search Avatar**.
+- `UserContentPurgeService` runs guild-wide content cleanup in the background and supports a dry-run preview.
+- `ForensicLogService` and `ForensicLogFormatter` record and format privacy-scoped staff audit logs.
+- **Emergency Lockdown** halts invite creation and activates heightened protection with `/panic engage`. Staff can end lockdown with `/panic release`.

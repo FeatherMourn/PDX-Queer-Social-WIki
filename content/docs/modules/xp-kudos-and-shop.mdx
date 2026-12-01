@@ -1,31 +1,102 @@
 ---
 title: "XP, Kudos & Shop"
-description: "Track progress, send Roses, and customize your rank."
+description: "Earn XP, climb the leaderboards, send Roses, and customize your rank card."
 ---
 
-<Tabs items={['Via Member Hub', 'Via Slash Command']}>
-<Tab value="Via Member Hub">
+<DiscordCard panelKey="community" />
 
-From <ChannelLink id="1575111842399789147" name="your-community" />, open **Rank and XP**, **Leaderboard**, or **My Appreciation / Give a Rose**. To thank the author of a specific message, open its menu and select **Apps → Give a Rose**.
+## How XP is generated
+
+- **Chat XP.** Earn **10 XP** per eligible message. Messages must have at least **8 characters**. A **60-second cooldown**, duplicate and spam filtering, and a daily cap apply.
+- **Voice XP.** Earn **5 XP per interval** in eligible voice channels with at least **2 human participants**. The default interval is **5 minutes**. Self-muting is allowed. Self-deafening, AFK participation, Stage channels, server mute or deafen, and excluded rooms prevent Voice XP.
+- **Quests and ecosystem XP.** Daily quests award **20 XP** and weekly quests award **60 XP**. Book Club nominations and votes award **8 XP** each. Those interactions, Roses and kudos, mini-games, and garden tending count toward a combined daily ecosystem cap of **40 XP** before bonuses.
+
+### Multipliers and collective bonuses
+
+- **Daily streaks** add up to **+25% XP**. Streak Freezes protect your streak when you miss a day.
+- **Server Boosters** earn an XP multiplier while their boost is active.
+- **Cooperative Synergy** bonuses come from working together in the garden and other community activities.
+- **Prestige Stars** add **+5% XP per star**, up to **5 stars** for a **+25%** bonus.
+- **Server Bloom** unlocks a weekend XP boost for everyone when the community earns **5,000 XP** server-wide in a week.
+
+## Level Feed
+
+<ChannelLink id="1499223844282568838" name="level-feed" /> celebrates member progress and anniversaries.
+
+- **Level-up cards** announce when a member reaches a new level. **Milestone promotions** mark the levels that award a role.
+- **Prestige promotions** celebrate members who earn a Prestige Star through `/prestige`, available to eligible members at **Level 100+**.
+- **Quarterly Rose Chapter Finale Awards** recognize the **top 3 XP earners** in each chapter. **Q1** is Winter Bloom, **Q2** is Spring Rose, **Q3** is Pride Summer, and **Q4** is Autumn Harvest.
+- **Roseversaries** celebrate anniversaries of the date a member joined the server.
+
+| Level | Milestone role |
+| --- | --- |
+| 5 | Established Member |
+| 10 | Rose Bud |
+| 20 | Cascadia Bloom |
+| 35 | Rose City Luminary |
+| 50 | Velvet Briar |
+| 75 | Rose Sovereign |
+| 100 | Evergreen Legend |
+
+To control your level-up posts, open **Your Profile → Settings & Privacy** and choose **Turn Level-Ups Off** or **Turn Level-Ups On**.
+
+## Leaderboards and leaderboard tools
+
+Open <ChannelLink id="1538944899997499472" name="leaderboard" /> or run `/leaderboard`. Weekly and monthly boards reset at the start of each period. **You keep your Total XP and Level permanently.**
+
+| View | What it ranks |
+| --- | --- |
+| Weekly Community (Overall) | Overall XP earned this week |
+| Weekly Chat | Chat XP earned this week |
+| Weekly Voice | Voice XP earned this week |
+| Monthly | Overall XP earned this month |
+| All-Time | Total XP earned across all periods |
+| Seasonal Rose Chapter | XP earned in the current quarterly chapter |
+| Helpful Neighbors | Member appreciation and kudos activity |
+| Roseboard Stars | Recognition earned through featured Roseboard messages |
+| Cozy Arcade | Mini-game activity and results |
+
+- Use the **view and category switchers** to choose a time period or ranking category. Use **Previous** and **Next** to browse pages.
+- Select **My Rank** to see your placement. Run `/rank [member]` to open your rank card or specify another member.
+- Use **Find Member** to search for someone on the board.
+- To hide yourself from the leaderboard, run `/leaderboard hidden:True` or select **Hide on Leaderboard** in **Your Profile → Settings & Privacy**.
+
+## Appreciation, Roses and Roseboard
+
+<Tabs items={['Appreciation panel', 'Quick actions']}>
+<Tab value="Appreciation panel">
+
+Open **My Appreciation / Give a Rose** or run `/appreciation`. **New Appreciation** opens unread recognition. Select an entry and choose **Keep This** to store it under **My Appreciation**, or **Remove This** to dismiss it. **Privacy Settings** controls whether you receive new appreciation.
 
 </Tab>
-<Tab value="Via Slash Command">
+<Tab value="Quick actions">
 
-Use `/rank [member]` for a rank card, `/leaderboard [hidden]` for rankings or visibility, `/kudos member [note]` to send a Rose, or `/appreciation` to open your private kudos panel.
+Use `/kudos member [note]` to thank a member, or open a message's menu and choose **Apps → Give a Rose** to thank its author.
 
 </Tab>
 </Tabs>
 
-<DiscordCard panelKey="community" />
+**Give Appreciation** asks for a recipient and a recognition type. On the review screen, use **Add Note** to write an optional note of up to **300 characters**. **Send Appreciation** sends the Rose and earns Community XP for both members. You can give one Rose per recipient each day, and the recipient must have appreciation enabled. You can send **3 Roses per day** at first, **4 at Level 10**, and **5 at Level 35**.
+
+The eight recognition types are **Rose**, **Supported Me**, **Made Me Feel Welcome**, **Showed Kindness**, **Helped Me Out**, **Held Space**, **Made Me Feel Seen**, and **Lifted My Spirits**.
 
 ### Roseboard
 
-Eligible messages with **three Roses** can be highlighted in <ChannelLink id="1574143952318107648" name="roseboard" />. Exclusions include support, After Hours, selfies, meetup photos, advocacy, Rose Exchange, and sensitive tags. Check with staff privately if you need a highlight reviewed.
+Eligible messages with **3 🌹 reactions from other members** automatically appear in <ChannelLink id="1574143952318107648" name="roseboard" />. Roseboard mirrors edits and removes featured copies when the original message is deleted.
 
-### Progress and rewards
+For privacy, Roseboard excludes **Support & Advice**, **Identity Discovery/The Grove**, **Health & Wellness**, **Meetup Photos**, **Selfies**, **Rose Exchange**, **Advocacy**, **Guardian Mail**, **Staff/Mod channels**, and **After Hours**. It also excludes posts tagged `Trigger Warning`, `Loss`, `Memorial`, `Rainbow Bridge`, `Gains`, `Progress`, `Workout Logs`, `Daily-Fits`, or `Showcase`.
 
-- `/quests` shows daily and weekly goals and available claims. `/bingo` opens your monthly card and line rewards.
-- `/shop` opens the Petal Shop. Choose **Buy** or **Customize** when available.
-- `/passport` shows event stamps and available check-ins.
-- `/prestige` offers eligible Level 100+ members a permanent Prestige Star. Review the confirmation before accepting.
-- **My Story** lets you share a personal story through the Community panel.
+## Quests, Bingo, Passport, Shop, Prestige and My Story
+
+| Tool | What to do |
+| --- | --- |
+| `/quests` | Claim completed daily quests for **20 XP** and weekly quests for **60 XP**. Track your streak and use Streak Freezes to protect it. |
+| `/bingo` | Open the monthly **3×3** card. Use **Refresh** to update progress and **Claim** when a line is available. |
+| `/passport` | View PDX Explorer Passport stamps and available event check-ins. |
+| `/shop` | Buy available cosmetics or choose **Customize**. **Tagline** opens **Rank Tagline** (up to **60 characters**). **Color Accent** opens **Rank Color Accent** and accepts a hex color such as `#B56A7A`. Leave an edit blank to clear it. **Clear Badges** removes chosen badges. |
+| `/prestige` | At **Level 100+**, eligible members can review and confirm a permanent Prestige Star. |
+| **My Story** | View your progression story privately. Choose **Share to Channel** to publish the story card. |
+| **Server Bloom announcement** | The community reached its weekly XP goal and unlocked the server-wide weekend boost. |
+| **Roseversaries** | Celebrate the anniversary of joining the community in the Level Feed. |
+
+![Your Community panel](/images/panel-your-community.svg)

@@ -8,10 +8,10 @@
           "[FOR SALE]",
           "[WANTED]",
           "[TRADE]",
-          "[FREE]",
-          "[SOLD]"
+          "[FREE]"
         ],
-        "maxChoices": 1
+        "maxChoices": 1,
+        "optional": false
       },
       {
         "label": "Item",
@@ -53,7 +53,8 @@
           "#Gaming-Local",
           "#Community-Events"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Activity Title",
@@ -101,7 +102,8 @@
           "#All-Ages",
           "#Pet-Friendly"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Business",
@@ -149,7 +151,8 @@
           "Party Games",
           "✅ Full / Closed"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Game",
@@ -192,7 +195,8 @@
           "#Education",
           "#Local-Gov"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Title",
@@ -238,7 +242,8 @@
           "# Coastal Region",
           "# Columbia Gorge"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Trail and Region",
@@ -290,7 +295,8 @@
           "🎭 #Contemporary/Lit",
           "#Non-Fiction"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Book + Author",
@@ -332,7 +338,8 @@
           "📜 [Rules/Policy]",
           "[New Server Poll]"
         ],
-        "maxChoices": 1
+        "maxChoices": 5,
+        "optional": false
       },
       {
         "label": "Title",
@@ -381,7 +388,8 @@
           "#Adulting101",
           "#RelationshipTalk"
         ],
-        "maxChoices": 5
+        "maxChoices": 5,
+        "optional": false
       },
       {
         "label": "Post title",
@@ -424,7 +432,8 @@
           "#Navigating",
           "#Support"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Post title / Topic",
@@ -471,7 +480,8 @@
           "#Clark-County",
           "#Regional-PDX"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Resource or provider name and county",
@@ -513,7 +523,8 @@
           "#Pride-Community",
           "#Memories"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Meetup name and date",
@@ -585,7 +596,8 @@
           "🏆 Sports Talk",
           "❓ Advice & Questions"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Activity, sport, or milestone title",
@@ -630,7 +642,8 @@
           "Guides/Tips",
           "Spoiler Talk"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Game title and platform",
@@ -675,7 +688,8 @@
           "Campaign Active",
           "One-Shot"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Game or system title",
@@ -715,7 +729,8 @@
           "#Local-Music",
           "#Gig-Concert"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Artist, show, or band title",
@@ -757,7 +772,8 @@
           "#Digital-Media",
           "#Classics"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Title, format, and where to watch",
@@ -799,7 +815,8 @@
           "#Genre-Dive",
           "#Playlist-Share"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Artist, album, track, or playlist",
@@ -842,7 +859,8 @@
           "#Poetry-Essays",
           "#Creative-Writing"
         ],
-        "maxChoices": 2
+        "maxChoices": 2,
+        "optional": false
       },
       {
         "label": "Book, author, or piece title",
@@ -899,7 +917,8 @@
           "#Intermediate",
           "#Advanced"
         ],
-        "maxChoices": 4
+        "maxChoices": 4,
+        "optional": false
       },
       {
         "label": "Dish name and prep or cook time",
@@ -942,7 +961,8 @@
           "#DIY-Projects",
           "#Inspo-Resources"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Project title and medium or tools",
@@ -985,7 +1005,8 @@
           "#Prop-Making",
           "#Con-Local-Events"
         ],
-        "maxChoices": 3
+        "maxChoices": 3,
+        "optional": false
       },
       {
         "label": "Character, outfit, or prop title",

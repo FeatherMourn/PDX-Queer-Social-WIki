@@ -1,29 +1,30 @@
 ---
 title: "PDX Resources"
-description: "Search the private local resource directory."
+description: "Search the local resource directory privately."
 ---
 
-<Tabs items={['Via Member Hub', 'Via Slash Command']}>
-<Tab value="Via Member Hub">
-
-Open <ChannelLink id="1436791159396765890" name="pdx-metro-community-resources" />, then choose a category or **Search Directory**.
-
+<Tabs items={['Discord panel', 'Slash command']}>
+<Tab value="Discord panel">
+Open <ChannelLink id="1436791159396765890" name="pdx-metro-community-resources" /> and choose **Food**, **Health**, **Legal Aid**, **Financial Aid**, **Housing**, or **Crisis** for private results.
 </Tab>
-<Tab value="Via Slash Command">
-
-Run `/resources [county] [category] [keyword]` and fill in the filters you need.
-
+<Tab value="Slash command">
+Run `/resources [county] [category] [keyword]` with any filters you need.
 </Tab>
 </Tabs>
 
-Search privately across Multnomah, Washington, Clackamas, and Clark counties. Browse food, health, legal aid, financial aid, housing, and crisis care.
-
 <DiscordCard panelKey="resources" />
 
-<Callout title="Crisis care">
-Use the **Crisis** category or **Crisis Lifelines** in <ChannelLink id="1575111846158139422" name="staff-help-desk" /> to find current support options.
-</Callout>
+| Button | Form fields and result |
+| --- | --- |
+| Search Directory | **Search PDX Resources** uses optional **County** (60 chars), **Category** (60), and **Keyword** (100). |
+| Suggest a Resource | Requires **Resource name** (100), **Public website** (400), **County** (80), and **Category** (100). Add optional **Description and contact details** (700). Staff review the suggestion. |
+| Flag Outdated Info | **Flag Outdated Resource Info** requires **Resource name** (256) and **What needs updating?** (700). Staff review the change. |
 
-Use **Suggest a Resource** to send staff the name, location, and service link. Use **Flag Outdated Info** on an existing listing and describe what changed. Include an official source when available.
+<Callout title="Crisis Lifelines">
+- **988 Suicide & Crisis Lifeline** · 988
+- **Trans Lifeline** · 877-565-8860
+- **The Trevor Project** · 866-488-7386
+- **Multnomah County Crisis Line** · 503-988-4888
+</Callout>
 
 ![PDX Community Resources panel](/images/panel-resources.svg)

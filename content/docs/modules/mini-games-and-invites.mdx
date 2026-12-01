@@ -1,10 +1,130 @@
 ---
 title: "Mini-Games & Invites"
-description: "Visit the garden, play a game, or invite a friend."
+description: "Care for a virtual pet, grow the shared garden, play community games, or create a Discord invite."
 ---
 
-- <ChannelLink id="1574419686853054585" name="cooperative-rose-garden" /> — Open `/garden` to plant or water Roses together.
-- <ChannelLink id="1574349871215812658" name="virtual-pets" /> — Use `/pet adopt species name` to adopt a companion. Try `/pet status`, `/pet care action`, `/pet visit friend`, or `/pet shop action [cosmetic]`.
-- <ChannelLink id="1574418827591286886" name="cozy-mini-games" /> — Play the daily `/wordle` privately, post a `/trivia` question, start a `/rumble` lobby, place a pixel with `/canvas`, or vote on the next `/adventure` choice. Use `/wrapped [year]` to revisit your year privately.
+<Tabs items={['Games', 'Invites']}>
+<Tab value="Games">
 
-To invite a friend, run `/invite` or open <ChannelLink id="1574433657853059073" name="invite-a-friend" />. Share the personal QR card with the person you want to invite.
+## Virtual Pets
+
+Open <ChannelLink id="1574349871215812658" name="virtual-pets" /> or use `/pet`.
+
+### How it works
+
+Your companion grows through four stages as it gains pet XP. Care actions change its **Happiness**, **Fullness**, and **Energy**.
+
+| Growth stage | Pet XP |
+| --- | --- |
+| Baby | under 50 XP |
+| Sprout | 50–149 XP |
+| Cozy Adult | 150–299 XP |
+| Pride-Crowned | 300+ XP |
+
+### How to play
+
+1. **Adopt.** Use `/pet adopt species name` and choose **Rainforest Crow**, **Mossy Frog**, **Stumptown Cat**, **Cozy Fox**, **Rose Bumblebee**, or **Pacific Otter**. Adoption names can be **1–32 characters**. **Rename** opens **New pet name**, which accepts **2–32 characters**.
+2. **Check in and care.** Use `/pet status` or **Open My Companion** to check your pet. Use `/pet care action` with one of the actions below. Care has a **1-hour cooldown**. **Share My Pet** posts a companion card.
+3. **Visit a friend.** Use `/pet visit friend` to start a playdate. Visits have a **4-hour cooldown**.
+4. **Dress your pet.** Open **Boutique and Wardrobe** or use `/pet shop action [cosmetic]` to browse, buy, or wear outfits.
+
+| Care action | Effect |
+| --- | --- |
+| `feed` | +5 Happiness, +25 Fullness |
+| `play` | +20 Happiness, −10 Energy, −5 Fullness |
+| `walk` | +15 Happiness, −15 Energy, −10 Fullness |
+| `nap` | +5 Happiness, +35 Energy |
+
+| Outfit | Rose Petals |
+| --- | --- |
+| Pride Bandana | 20 |
+| Tiny Raincoat | 20 |
+| Witch Hat | 20 |
+| Rose Crown | 20 |
+| Stumptown Scarf | 20 |
+| Cozy Beanie | 25 |
+| Flower Collar | 30 |
+
+## Cooperative Rose Garden
+
+Open <ChannelLink id="1574419686853054585" name="cooperative-rose-garden" /> or use `/garden`.
+
+### How it works
+
+Everyone on the server shares one garden. Planting and tending flowers help the community tree grow through six stages. The garden shares three vitals: **Hydration**, **Sunshine**, and **Soil Richness**.
+
+| Tree stage | Progress needed |
+| --- | --- |
+| Seeded Soil | 0 |
+| Tiny Sprout | 25 |
+| Young Sapling | 75 |
+| Blooming Rose Tree | 175 |
+| Pride Conservatory Tree | 350 |
+| Ancient Golden Rose Tree | 600 |
+
+Weather changes every **6 hours on Pacific time**. Tending a vital below **60** or matching the active weather grants bonus progress and **Rose Petals**.
+
+| Portland weather | Boosted action |
+| --- | --- |
+| Portland Rain | `water` |
+| Morning Mist | `plant` |
+| Sunbreak | `sun` |
+| Golden Hour | `compost` |
+
+### How to play
+
+1. **Plant a flower.** Open `/garden` and select **Plant a Flower**, or run `/garden plant`. Choose **Crimson Rose**, **Pride Tulip**, **Pacific Lavender**, **Golden Marigold**, **Cherry Blossom**, or **Mossy Fern**. Add an optional **Dedication** of up to **120 characters**.
+2. **Tend the garden.** Choose **Water** (`/garden water`) to restore Hydration, **Sun and Prune** (`/garden sun`) to restore Sunshine, or **Compost** to restore Soil Richness. Tending has a **4-hour cooldown**.
+3. **Harvest and check your stats.** Select **Claim Harvest** to collect available rewards or **My Garden Stats** to see your contributions.
+
+## Cozy Mini-Games
+
+Find community games in <ChannelLink id="1574418827591286886" name="cozy-mini-games" />.
+
+### How it works
+
+Rose Wordle and Rose City Wrapped open privately. Trivia, Rose Rumble, Shared Pixel Canvas, and Portland Adventure give members ways to answer, compete, create, and vote together.
+
+### How to play
+
+#### Rose Wordle
+
+Run `/wordle` to open your private board. Guess the **5-letter Pacific or cozy-themed word** in up to **6 guesses**. The puzzle resets daily on Pacific time. You can share your streak summary using the 🟩🟨⬛ result grid.
+
+#### Trivia
+
+Run `/trivia` to post a community trivia round. Each member gets **one attempt per round**. The game tracks your streak and correct answers.
+
+#### Rose Rumble
+
+Run `/rumble` to open a lobby for a Portland-themed elimination battle with **2–24 players**. The **Host** can start early once **2 players** have joined. The lobby closes automatically if fewer than two join. The champion wins **5 Rose Petals**.
+
+#### Shared Pixel Canvas
+
+Use `/canvas view` to see the shared **32×32** canvas. Use `/canvas place x y color` to place a pixel, with coordinates **0–31** on both axes. Pixel placement has a cooldown, and the canvas automatically saves monthly PNG snapshots.
+
+The 16 colors are `red`, `orange`, `yellow`, `green`, `blue`, `purple`, `pink`, `lightblue`, `white`, `black`, `rose`, `teal`, `gold`, `brown`, `lavender`, and `mint`.
+
+#### Portland Adventure
+
+Use `/adventure view` to read the current scene and `/adventure vote 1-3` to pick a choice from **1 to 3**. The story advances automatically every **Wednesday and Sunday**. Staff can also run `/adventure advance`.
+
+The five interconnected chapters are *The Lanterns of Forest Park*, *Midnight at Powell’s*, *The Bridge of Roses*, *St Johns Fog Market*, and *Hawthorne Tea and Tides*.
+
+#### Rose City Wrapped
+
+Use `/wrapped [year]` to open your private annual summary card.
+
+</Tab>
+<Tab value="Invites">
+
+<DiscordCard panelKey="invite" />
+
+Open **Invite & QR Hub** in <ChannelLink id="1574433657853059073" name="invite-a-friend" /> or run `/invite`. **1-Use Friend Pass** allows one use in 24 hours. **Meetup Pass** allows five uses in seven days. **Staff Event QR** is staff-only and allows 25 uses in seven days. **My Active Invites / Revoke** lists your active invites and offers **Revoke All My Invites**.
+
+<Callout title="Invite limits">
+Verified members can create invites every **5 minutes**. Levels **1, 20, and 50** allow **3, 4, and 5** simultaneous active invites respectively. Lockdown pauses creation.
+</Callout>
+
+</Tab>
+</Tabs>

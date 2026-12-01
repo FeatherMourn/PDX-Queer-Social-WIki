@@ -24,6 +24,12 @@ const steps = [
   ['Find a channel to say hello', '/docs/start-here/server-map'],
 ];
 
+const programs = [
+  ['Programs Overview', '/docs/programs'],
+  ['Security & Moderation', '/docs/programs/security-and-moderation'],
+  ['Mission Control & Ops', '/docs/programs/mission-control-and-ops'],
+];
+
 export default function HomePage() {
   return (
     <main className="rg-home">
@@ -43,7 +49,7 @@ export default function HomePage() {
             <li key={label}>
               <Link className="rg-tile rg-step-tile" href={href}>
                 <span><span aria-hidden="true">{index + 1}. </span>{label}</span>
-                <ArrowRight className="size-4 shrink-0 text-[var(--color-fd-primary)]" aria-hidden="true" />
+                <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
               </Link>
             </li>
           ))}
@@ -56,9 +62,20 @@ export default function HomePage() {
             <Link className="rg-tile" key={slug} href={`/docs/modules/${slug}`}>
               <h3 className="flex items-center justify-between gap-2">
                 <span>{label}</span>
-                <ArrowUpRight className="size-4 shrink-0 text-[var(--color-fd-primary)]" aria-hidden="true" />
+                <ArrowUpRight className="size-4 shrink-0" aria-hidden="true" />
               </h3>
               <p>{description}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+      <section className="rg-home-section rg-programs">
+        <h2>System &amp; Programs</h2>
+        <div className="rg-grid rg-home-grid">
+          {programs.map(([label, href]) => (
+            <Link className="rg-tile rg-step-tile" key={href} href={href}>
+              <span>{label}</span>
+              <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
             </Link>
           ))}
         </div>
