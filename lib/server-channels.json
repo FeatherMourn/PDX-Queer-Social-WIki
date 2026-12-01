@@ -1,0 +1,447 @@
+[
+  {
+    "name": "The Entryway",
+    "channels": [
+      {
+        "id": "1433920476387741747",
+        "name": "👋┃start-here",
+        "type": "Text"
+      },
+      {
+        "id": "1433601270962458725",
+        "name": "📜┃rose-city-rules",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "Member Hub",
+    "channels": [
+      {
+        "id": "1574433657853059073",
+        "name": "🎟️┃invite-a-friend",
+        "type": "Text"
+      },
+      {
+        "id": "1434923833718210764",
+        "name": "👋┃welcome-home",
+        "type": "Text"
+      },
+      {
+        "id": "1573682250086617189",
+        "name": "📜┃community-rules",
+        "type": "Text"
+      },
+      {
+        "id": "1575111841061933199",
+        "name": "🪪┃your-profile",
+        "type": "Text"
+      },
+      {
+        "id": "1575111842399789147",
+        "name": "🌹┃your-community",
+        "type": "Text"
+      },
+      {
+        "id": "1575111844991995934",
+        "name": "📝┃form-launchers",
+        "type": "Text"
+      },
+      {
+        "id": "1575111846158139422",
+        "name": "🛟┃staff-help-desk",
+        "type": "Text"
+      },
+      {
+        "id": "1488932864912392292",
+        "name": "📰┃server-directory",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "Server & Staff Support",
+    "channels": [
+      {
+        "id": "1433668742801526854",
+        "name": "📢┃announcements",
+        "type": "News"
+      },
+      {
+        "id": "1438941440754323610",
+        "name": "💡┃server-suggestions-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1486098739813810186",
+        "name": "📋┃the-rose-ballot-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1436830382539538484",
+        "name": "❓┃how-to-guides",
+        "type": "Forum"
+      }
+    ]
+  },
+  {
+    "name": "External Connections",
+    "channels": [
+      {
+        "id": "1490615139970318346",
+        "name": "🤝┃community-partners-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1436791159396765890",
+        "name": "📍┃pdx-metro-community-resources",
+        "type": "Text"
+      },
+      {
+        "id": "1490615239828443248",
+        "name": "🔗┃affiliate-links",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "Community Resources",
+    "channels": [
+      {
+        "id": "1475031185007710319",
+        "name": "🫂┃support-and-advice-forums",
+        "type": "Forum"
+      },
+      {
+        "id": "1490600029621063740",
+        "name": "🌱┃identity-discovery-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1433803717181833258",
+        "name": "🧠┃health-and-wellness-resources-forum",
+        "type": "Forum"
+      }
+    ]
+  },
+  {
+    "name": "The Rose Garden",
+    "channels": [
+      {
+        "id": "1538906176509583491",
+        "name": "FEATHERS VC COME SAY HI !!!",
+        "type": "Voice"
+      },
+      {
+        "id": "1433679672524406874",
+        "name": "👋┃first-blossoms-introduction",
+        "type": "Text"
+      },
+      {
+        "id": "1455286347995807878",
+        "name": "❓┃question-of-the-day",
+        "type": "Text"
+      },
+      {
+        "id": "1433679279564259499",
+        "name": "💬┃general-chitchat",
+        "type": "Text"
+      },
+      {
+        "id": "1433803543822860450",
+        "name": "💕┃dating-and-love",
+        "type": "Text"
+      },
+      {
+        "id": "1433679867936772167",
+        "name": "🌌┃deep-dive-topics",
+        "type": "Text"
+      },
+      {
+        "id": "1538944899997499472",
+        "name": "📊┃leaderboard",
+        "type": "Text"
+      },
+      {
+        "id": "1499223844282568838",
+        "name": "📈┃level-feed",
+        "type": "Text"
+      },
+      {
+        "id": "1574143952318107648",
+        "name": "🌹┃roseboard",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "Server Mini-Games",
+    "channels": [
+      {
+        "id": "1574349871215812658",
+        "name": "🐾┃virtual-pets",
+        "type": "Text"
+      },
+      {
+        "id": "1574418827591286886",
+        "name": "🎮┃cozy-mini-games",
+        "type": "Text"
+      },
+      {
+        "id": "1574419686853054585",
+        "name": "🌷┃cooperative-rose-garden",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "Snapshot Gallery",
+    "channels": [
+      {
+        "id": "1490615748983525376",
+        "name": "📸┃server-meetup-photos",
+        "type": "Forum"
+      },
+      {
+        "id": "1439039596863426621",
+        "name": "🤳┃selfies-sfw-only",
+        "type": "Text"
+      },
+      {
+        "id": "1463598871979757670",
+        "name": "🐱┃pet-pics-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1433807731390808174",
+        "name": "🖼️┃pics-and-memes",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "PDX Local Life",
+    "channels": [
+      {
+        "id": "1574446901724455074",
+        "name": "🗓️┃upcoming-events-calendar",
+        "type": "Text"
+      },
+      {
+        "id": "1574448227560849489",
+        "name": "🏳️‍🌈┃pdx-queer-events-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1433799074880028844",
+        "name": "🗺️┃pdx-meetup-chitchat",
+        "type": "Text"
+      },
+      {
+        "id": "1433784914964385902",
+        "name": "🌲┃pdx-meetup-planning-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1433798122458452089",
+        "name": "☕┃pdx-recommendations-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1433784230113972274",
+        "name": "✊┃queer-advocacy-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1499170857455714395",
+        "name": "🪙┃the-rose-exchange",
+        "type": "Forum"
+      }
+    ]
+  },
+  {
+    "name": "After Hours (18+)",
+    "channels": [
+      {
+        "id": "1536948091511509012",
+        "name": "🔞┃nsfw- Champagne Room-VC",
+        "type": "Voice"
+      },
+      {
+        "id": "1433804729447747656",
+        "name": "⭐┃access-here",
+        "type": "Text"
+      },
+      {
+        "id": "1433804962944778331",
+        "name": "🔞┃nsfw-social-chat",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "Outdoors & Recreation",
+    "channels": [
+      {
+        "id": "1524459794038132907",
+        "name": "🦋┃nature-and-wildlife",
+        "type": "Text"
+      },
+      {
+        "id": "1524460292912709642",
+        "name": "🌱┃gardening-and-plants",
+        "type": "Text"
+      },
+      {
+        "id": "1524460581833412749",
+        "name": "🏋️┃fitness-and-sports",
+        "type": "Forum"
+      },
+      {
+        "id": "1524469659263570031",
+        "name": "🥾┃hiking-and-gear",
+        "type": "Forum"
+      }
+    ]
+  },
+  {
+    "name": "Gaming Central",
+    "channels": [
+      {
+        "id": "1433801074111811715",
+        "name": "👾┃gaming-social",
+        "type": "Text"
+      },
+      {
+        "id": "1438615879297532036",
+        "name": "📱┃mobile-gaymers",
+        "type": "Text"
+      },
+      {
+        "id": "1488559710675140830",
+        "name": "🏆┃looking-for-group",
+        "type": "Forum"
+      },
+      {
+        "id": "1436889131228594328",
+        "name": "🕹️┃video-game-forums",
+        "type": "Forum"
+      },
+      {
+        "id": "1433800433897312326",
+        "name": "🎲┃tabletop-and-ttrpg-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1490642448471298158",
+        "name": "🎁┃gaming-loot-and-news",
+        "type": "Text"
+      }
+    ]
+  },
+  {
+    "name": "The Hangouts (VC)",
+    "channels": [
+      {
+        "id": "1433802058909089843",
+        "name": "🎤┃VC - Social Lounge",
+        "type": "Voice"
+      },
+      {
+        "id": "1490770401805205655",
+        "name": "🎭┃VC - The Gallery",
+        "type": "Voice"
+      },
+      {
+        "id": "1433803026128310453",
+        "name": "🎬┃VC - Movie & Stream",
+        "type": "Voice"
+      },
+      {
+        "id": "1433802741834186844",
+        "name": "📻┃VC - Music Zone",
+        "type": "Voice"
+      },
+      {
+        "id": "1433802184096612422",
+        "name": "🎧┃VC - Quiet Work Space",
+        "type": "Voice"
+      },
+      {
+        "id": "1433802559688282224",
+        "name": "🎤┃ Gaming Squad VC",
+        "type": "Voice"
+      },
+      {
+        "id": "1574206884624207963",
+        "name": "➕┃Create a Room",
+        "type": "Voice"
+      }
+    ]
+  },
+  {
+    "name": "Rose City Media & Sounds",
+    "channels": [
+      {
+        "id": "1441608482917974128",
+        "name": "💬┃media-and-music-chat",
+        "type": "Text"
+      },
+      {
+        "id": "1486094509216366684",
+        "name": "🎤┃pdx-music-scene-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1490619840526942319",
+        "name": "🎬┃film-and-media-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1441607047412973598",
+        "name": "🎸┃musical-favs-forum",
+        "type": "Forum"
+      }
+    ]
+  },
+  {
+    "name": "The Culture Club",
+    "channels": [
+      {
+        "id": "1490627349845119046",
+        "name": "💬┃book-talk-the-social-hub",
+        "type": "Text"
+      },
+      {
+        "id": "1433800293329670194",
+        "name": "📚┃the-bookshelf-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1490627752968060968",
+        "name": "📖┃monthly-book-club",
+        "type": "Forum"
+      }
+    ]
+  },
+  {
+    "name": "The Maker's Corner",
+    "channels": [
+      {
+        "id": "1487871788108091462",
+        "name": "🍲┃cooking-and-baking-forums",
+        "type": "Forum"
+      },
+      {
+        "id": "1433800141118116074",
+        "name": "🎨┃art-and-projects-forum",
+        "type": "Forum"
+      },
+      {
+        "id": "1475024196651450429",
+        "name": "🧝┃cosplay-and-fashion-forums",
+        "type": "Forum"
+      }
+    ]
+  }
+]

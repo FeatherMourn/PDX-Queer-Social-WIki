@@ -1,0 +1,10 @@
+{
+  "title": "Start Here",
+  "root": true,
+  "icon": "Compass",
+  "pages": [
+    "index",
+    "server-map",
+    "member-hub"
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "rose-exchange": {
+    "title": "Create an Exchange Listing",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "[FOR SALE]",
+          "[WANTED]",
+          "[TRADE]",
+          "[FREE]",
+          "[SOLD]"
+        ],
+        "maxChoices": 1
+      },
+      {
+        "label": "Item",
+        "example": "Oak side table from a Montavilla move",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Price and Neighborhood",
+        "example": "$20 | Montavilla, near SE Stark",
+        "maxLength": 160,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Description",
+        "example": "Light wear, fits on the 15 bus",
+        "maxLength": 800,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "pdx-meetup": {
+    "title": "Plan a PDX Meetup",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Outdoor-Active",
+          "#Casual-Social",
+          "#Creative-Events",
+          "#Gaming-Local",
+          "#Community-Events"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Activity Title",
+        "example": "Sketching at Laurelhurst Park",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Location, Access, and When",
+        "example": "SE 39th & Stark, bus 15 | Saturday at 2 PM Pacific or PENDING",
+        "maxLength": 400,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Cost with optional Seat Cap",
+        "example": "Free or Free | 12",
+        "maxLength": 120,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "pdx-spot": {
+    "title": "Recommend a PDX Spot",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Food & Drink",
+          "#Retail",
+          "#Services",
+          "#Queer-Owned",
+          "#Nightlife",
+          "#Outdoor & Rec",
+          "#Arts & Culture",
+          "#Safe-Space",
+          "#Affordable",
+          "#All-Ages",
+          "#Pet-Friendly"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Business",
+        "example": "Multnomah County Central Library",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Neighborhood and Optional Link",
+        "example": "Downtown near SW 10th | https://multcolib.org",
+        "maxLength": 400,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Why and Accessibility",
+        "example": "Quiet reading space, step-free entrance on SW 10th",
+        "maxLength": 600,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "lfg-squad": {
+    "title": "Start an LFG Squad",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "PC Lover",
+          "Console Gamer",
+          "Mobile",
+          "CrossPlay",
+          "Achievement Hunting",
+          "Casual / Chill",
+          "Competitive / Ranked",
+          "Co-op / PvE",
+          "PvP",
+          "Party Games",
+          "✅ Full / Closed"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Game",
+        "example": "Stardew Valley co-op with PDX neighbors",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Platform, Time, and Voice Chat",
+        "example": "PC on Steam, Friday at 7 PM Pacific, mic optional",
+        "maxLength": 300,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Seats",
+        "example": "3",
+        "maxLength": 3,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "queer-advocacy": {
+    "title": "Share an Advocacy Action",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Legislation",
+          "#Action-Alert",
+          "#Volunteer",
+          "#Mutual-Aid",
+          "#Education",
+          "#Local-Gov"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Title",
+        "example": "Public comment for LGBTQ+ services",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Goal",
+        "example": "Ask Portland City Council to fund LGBTQ+ services",
+        "maxLength": 600,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Source and Optional Deadline",
+        "example": "https://www.portland.gov/council | Wednesday by 5 PM Pacific",
+        "maxLength": 400,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "trail-beta": {
+    "title": "Share Trail Beta",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "🧭 # Trail-Beta",
+          "🎒 # Gear-Talk",
+          "🥾 # Hike-Meetup",
+          "🤝 #Gear-Classifieds",
+          "🌲 #General-Outdoors",
+          "# Urban & Local",
+          "# Mount-Hood",
+          "# Coastal Region",
+          "# Columbia Gorge"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Trail and Region",
+        "example": "Wildwood Trail via Lower Macleay, Forest Park",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Difficulty and Pass",
+        "example": "Moderate, steady uphill | No pass required",
+        "maxLength": 200,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Conditions",
+        "example": "Muddy after rain, with slick roots past the stone house",
+        "maxLength": 800,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "book-club": {
+    "title": "Pitch a Book",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "┃#Current Read",
+          "#Voting Open",
+          "#Voting Closed",
+          "#Completed",
+          "#LGBTQIA+ Lead",
+          "#Ace/Aro Spectrum",
+          "#PDX/Local Author",
+          "#Fantasy/Sci-Fi",
+          "#Thriller/Horror",
+          "#Romance",
+          "#Young Adult (YA)",
+          "#Historical Fiction",
+          "#Graphic Novel/Manga",
+          "🎭 #Contemporary/Lit",
+          "#Non-Fiction"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Book + Author",
+        "example": "Last Night at the Telegraph Club by Malinda Lo",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Content Warnings",
+        "example": "Homophobia and racism",
+        "maxLength": 300,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Pitch",
+        "example": "Discuss queer community and look for the ebook at Multnomah County Library",
+        "maxLength": 800,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "suggestions": {
+    "title": "Submit a Suggestion",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "🛠 [Technical/Bot]",
+          "🎭 [Roles]",
+          "📂 [Channel/Category",
+          "📜 [Rules/Policy]",
+          "[New Server Poll]"
+        ],
+        "maxChoices": 1
+      },
+      {
+        "label": "Title",
+        "example": "Add transit details to meetup posts",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Why",
+        "example": "TriMet routes and bike parking help members plan a car-free trip",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Impact and Who Would Benefit",
+        "example": "Members without cars could plan their route before RSVPing",
+        "maxLength": 600,
+        "multiline": true,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "support": {
+    "title": "Support and Advice Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Trigger Warning",
+          "#Venting",
+          "#Advice Wanted",
+          "#Perspective Check",
+          "#QueerJoyAndHurdles",
+          "#HeartToHeart",
+          "#TheSafetyNet",
+          "#NeurodivergentLife",
+          "#TheHustle",
+          "#PortlandLife",
+          "#Adulting101",
+          "#RelationshipTalk"
+        ],
+        "maxChoices": 5
+      },
+      {
+        "label": "Post title",
+        "example": "Work burnout - just need to vent, or Dating boundaries check-in",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "What is on your mind?",
+        "example": "Share as much or as little as feels safe. Use Discord spoilers for heavy details.",
+        "maxLength": 3000,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "How to Support You and Content Notes",
+        "example": "Please just listen | Optional notes: grief, no tough love",
+        "maxLength": 603,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "identity-discovery": {
+    "title": "Identity Discovery Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#NewGrowth",
+          "#TheMap",
+          "#ComingOut",
+          "#Euphoria",
+          "#Navigating",
+          "#Support"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Post title / Topic",
+        "example": "Trying out a new name",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Your story or question",
+        "example": "What happened, or what are you wondering about?",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "How we can support or celebrate you",
+        "example": "Encouragement, shared experiences, or just listening",
+        "maxLength": 200,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "health-wellness": {
+    "title": "Share a Health Resource",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#MentalHealth",
+          "#TransitionCare",
+          "#SexualHealth",
+          "#Wellness",
+          "#Emergency",
+          "#Multnomah-County",
+          "#Washington-County",
+          "#Clackamas-County",
+          "#Clark-County",
+          "#Regional-PDX"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Resource or provider name and county",
+        "example": "Clinic name, Multnomah County",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Services and queer-affirming notes",
+        "example": "What services are available, and what felt affirming?",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Cost, insurance, or contact link",
+        "example": "Sliding scale, insurance accepted, or a booking link",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "meetup-photos": {
+    "title": "Share Meetup Photos",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Outdoor-Meetup",
+          "#Social-Hangout",
+          "#Gaming-Event",
+          "#Pride-Community",
+          "#Memories"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Meetup name and date",
+        "example": "Laurelhurst Park picnic, June 14",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Caption and favorite moment",
+        "example": "Tell us what was happening and what made it memorable.",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Photo consent confirmation",
+        "example": "Confirm everyone visible gave consent to post",
+        "maxLength": 200,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "pet-pics": {
+    "title": "Share Pet Pics",
+    "fields": [
+      {
+        "label": "Pet name and species or breed",
+        "example": "Miso, tabby cat",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Personality or funny moment",
+        "example": "Miso climbs into every tote bag I bring home.",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Age, quirks, or fun fact",
+        "example": "Seven years old and afraid of bananas",
+        "maxLength": 200,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "fitness-sports": {
+    "title": "Fitness and Sports Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "💪 Gains & Progress",
+          "📋 Workout Logs",
+          "🏆 Sports Talk",
+          "❓ Advice & Questions"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Activity, sport, or milestone title",
+        "example": "First wheelchair basketball practice",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Routine, update, or question",
+        "example": "What did you try, or what would you like help with?",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Goals, gear, or feedback wanted",
+        "example": "Looking for beginner-friendly gear tips",
+        "maxLength": 200,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "video-games": {
+    "title": "Video Games Discussion",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "RPG/Adventure",
+          "Action/Shooter",
+          "Sim/Strategy",
+          "MMO/Online",
+          "Indie Gems",
+          "News/Patches",
+          "Guides/Tips",
+          "Spoiler Talk"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Game title and platform",
+        "example": "Stardew Valley on Switch",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Thoughts, guide, or discussion prompt",
+        "example": "What advice would you give a first-time player?",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Spoiler warning or co-op note",
+        "example": "Early-game details only, open to co-op",
+        "maxLength": 200,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "tabletop-ttrpg": {
+    "title": "Tabletop and TTRPG Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "D&D/Pathfinder",
+          "Indie/Rules-Light",
+          "Board Games",
+          "TCG/Cards",
+          "In-Person",
+          "Online/Digital",
+          "Campaign Active",
+          "One-Shot"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Game or system title",
+        "example": "Monster of the Week one-shot",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Pitch, discussion, or table details",
+        "example": "Describe the premise, the table, or your discussion topic.",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Schedule, in-person or VTT, and safety tools",
+        "example": "Sunday at 2 PM, in person, lines and veils",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "pdx-music-scene": {
+    "title": "PDX Music Scene Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Recruitment",
+          "#Local-Music",
+          "#Gig-Concert"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Artist, show, or band title",
+        "example": "SE Portland indie showcase",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Venue, date, genres, or instruments needed",
+        "example": "Venue and show date, or the styles and instruments you need",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Tickets, links, or contact info",
+        "example": "Ticket link, band page, or preferred contact",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "film-media": {
+    "title": "Film and Media Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Movie-Talk",
+          "#TV-Shows",
+          "#Local-Cinema",
+          "#Digital-Media",
+          "#Classics"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Title, format, and where to watch",
+        "example": "Documentary title, film, Hollywood Theatre",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Review, hot take, or discussion prompt",
+        "example": "What worked for you, or what would you like to discuss?",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Spoiler level and content notes",
+        "example": "Spoiler-free, brief discussion of grief",
+        "maxLength": 200,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "musical-favs": {
+    "title": "Share a Music Favorite",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Artist-Spotlight",
+          "#Album-Review",
+          "#Track-of-the-Week",
+          "#Genre-Dive",
+          "#Playlist-Share"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Artist, album, track, or playlist",
+        "example": "Rainy-day bike ride playlist",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Why you love it and standout tracks",
+        "example": "Tell us what you keep coming back to and where to start.",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Genre, vibe, and streaming link",
+        "example": "Dream pop, mellow, link to your playlist",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "bookshelf": {
+    "title": "Bookshelf Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#General-Chat",
+          "#Novel-Series",
+          "#Theory-NonFiction",
+          "#Graphic-Novels",
+          "#Poetry-Essays",
+          "#Creative-Writing"
+        ],
+        "maxChoices": 2
+      },
+      {
+        "label": "Book, author, or piece title",
+        "example": "Book title and author, or the title of your piece",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Review, excerpt, or discussion prompt",
+        "example": "Share what stood out to you, an excerpt, or a question.",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Spoilers, content notes, or feedback wanted",
+        "example": "No spoilers, or tell readers what feedback you want",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "cooking-baking": {
+    "title": "Cooking and Baking Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Breakfast",
+          "#Lunch",
+          "#Appetizer",
+          "#Dinner",
+          "#Snack",
+          "#Dessert",
+          "#Drink",
+          "#Meal-Prep",
+          "#Italian",
+          "#Mexican",
+          "#Asian",
+          "#Indian",
+          "#American",
+          "#Mediterranean",
+          "#Greek",
+          "#French",
+          "#Quick-Under-30",
+          "#Easy",
+          "#Intermediate",
+          "#Advanced"
+        ],
+        "maxChoices": 4
+      },
+      {
+        "label": "Dish name and prep or cook time",
+        "example": "Strawberry crumble, 15 min prep and 30 min bake",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Ingredients and steps or recipe notes",
+        "example": "List the ingredients and steps, or share what you changed.",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Dietary notes, swaps, and tips",
+        "example": "Contains wheat and dairy, oat topping works too",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "art-projects": {
+    "title": "Art and Projects Showcase",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Finished-Work",
+          "#Work-In-Progress",
+          "#Digital-Art",
+          "#Physical-Crafts",
+          "#DIY-Projects",
+          "#Inspo-Resources"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Project title and medium or tools",
+        "example": "St. Johns Bridge linocut",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Process, story, or resources",
+        "example": "What inspired it, and how did you make it?",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Critique preference and socials",
+        "example": "Composition feedback welcome, portfolio link",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  },
+  "cosplay-fashion": {
+    "title": "Cosplay and Fashion Post",
+    "fields": [
+      {
+        "label": "Forum tags",
+        "choices": [
+          "#Showcase",
+          "#WIP",
+          "#Help-Needed",
+          "#Daily-Fits",
+          "#Prop-Making",
+          "#Con-Local-Events"
+        ],
+        "maxChoices": 3
+      },
+      {
+        "label": "Character, outfit, or prop title",
+        "example": "Foam prop for Rose City Comic Con",
+        "maxLength": 100,
+        "multiline": false,
+        "optional": false
+      },
+      {
+        "label": "Materials, breakdown, or question",
+        "example": "What did you use, how did you make it, or where are you stuck?",
+        "maxLength": 1200,
+        "multiline": true,
+        "optional": false
+      },
+      {
+        "label": "Con or event, credits, feedback preference",
+        "example": "Event, photographer or maker credit, and feedback you want",
+        "maxLength": 240,
+        "multiline": false,
+        "optional": true
+      },
+      {
+        "label": "Photos or attachments",
+        "optional": true,
+        "files": true
+      }
+    ]
+  }
+}

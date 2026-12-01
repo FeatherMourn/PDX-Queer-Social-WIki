@@ -1,0 +1,16 @@
+{
+  "title": "Bot Modules",
+  "root": true,
+  "icon": "LayoutGrid",
+  "pages": [
+    "index",
+    "profiles-and-privacy",
+    "guided-forums",
+    "events-and-calendar",
+    "pdx-resources",
+    "xp-kudos-and-shop",
+    "voice-and-lounge",
+    "mini-games-and-invites",
+    "help-desk-and-safety"
+  ]
+}

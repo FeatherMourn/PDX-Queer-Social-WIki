@@ -1,4 +1,4 @@
-name: Deploy VitePress to GitHub Pages
+name: Deploy Fumadocs to GitHub Pages
 
 on:
   push:
@@ -24,11 +24,11 @@ jobs:
           node-version: 22
           cache: 'npm'
       - run: npm ci
-      - run: npm run docs:build
+      - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/.vitepress/dist
+          path: ./out
 
   deploy:
     needs: build

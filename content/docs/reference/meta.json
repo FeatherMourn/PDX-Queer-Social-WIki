@@ -1,0 +1,9 @@
+{
+  "title": "Commands & FAQ",
+  "root": true,
+  "icon": "Terminal",
+  "pages": [
+    "commands",
+    "troubleshooting"
+  ]
+}
